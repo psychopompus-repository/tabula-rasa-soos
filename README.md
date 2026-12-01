@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="120" alt="Psychopompus logo"></p>
+
 # Tabula Rasa (working name)
 
 An operating system for a mind that is grown, not trained. It starts with **no weights and no pretrained content**, only fixed laws, and everything it comes to know has to be built from what it lives through.
