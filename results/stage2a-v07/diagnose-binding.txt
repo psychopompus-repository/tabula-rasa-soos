@@ -1,0 +1,165 @@
+Binding diagnosis (not scoring): SUM-FB+, seeds 0-9, 50000 steps, rerun deterministically
+  seed 0: same world as the scored run (bound|pair_dist|pair_L|families found|held back|tested|made|pair families found|held back|tested|made: 1|0.607843|481.484297|575|398|117|1|258|150|49|1)
+    (A) partner-pair families tested: n 49, min 0.0000, median 0.0114, max 0.0599; d <= 0.01 in 24, d <= 0.05 in 48 (98 %); contexts with d > 0.05, mean 0.02 of 10
+        other families tested: n 68, min 0.0021, median 0.0082, max 0.0227; d <= 0.01 in 39, d <= 0.05 in 68 (100 %)
+        made into nodes: {o5,s5}@20500
+    (B) partner-pair components held back by closure: 150; the siblings with S > 0 that held them back: another sound 113, another object 95, domain C 20, a node 17, ring A 11, ring B 6 (8 of 262 were candidates)
+    (C) pair | end dist, end L, S | from step 5000: co-active sibling steps, locked (cos > 0.9) share, mean cos, steps with only one active | |dOm|, mean K (both members), |dOm| / K
+      0 | 0.604, 0.0, 0.73 | 6052, 0.80, 0.88, 1261 | 0.0028, 0.242, 0.01
+      1 | 0.450, 16.4, 2.93 | 8289, 0.84, 0.95, 2400 | 0.0281, 0.267, 0.11
+      2 | 0.450, 24.2, 1.77 | 11821, 0.88, 0.96, 1386 | 0.0283, 0.277, 0.10
+      3 | 0.815, 0.1, 2.93 | 8179, 0.62, 0.79, 1616 | 0.0671, 0.276, 0.24
+      4 | 0.445, 1.1, 2.33 | 9545, 0.74, 0.90, 1357 | 0.0407, 0.265, 0.15
+      5 | 0.448, 3755.7, 2.34 | 8725, 1.00, 0.99, 1292 | 0.0123, 0.289, 0.04
+      6 | 1.207, 1.3, 2.07 | 8119, 0.65, 0.84, 2356 | 0.0528, 0.261, 0.20
+      7 | 0.444, 53.1, 2.85 | 7862, 0.90, 0.96, 1787 | 0.0228, 0.258, 0.09
+    tree (top level): o0  o4  s3  o1  s1  A0  A1  B0  B1  B2  B3  C3  C2  C1  o2  s2  s7  s4  o7  o6  s6  o3  C0  N48{o5,s5}  A3  A2  s0
+  seed 1: same world as the scored run (bound|pair_dist|pair_L|families found|held back|tested|made|pair families found|held back|tested|made: 0|0.527274|1005.413827|548|386|157|0|227|137|86|0)
+    (A) partner-pair families tested: n 86, min 0.0000, median 0.0000, max 0.0005; d <= 0.01 in 86, d <= 0.05 in 86 (100 %); contexts with d > 0.05, mean 0.00 of 10
+        other families tested: n 71, min 0.0000, median 0.0004, max 0.0161; d <= 0.01 in 70, d <= 0.05 in 71 (100 %)
+        made into nodes: none
+    (B) partner-pair components held back by closure: 137; the siblings with S > 0 that held them back: another object 126, another sound 90, domain C 20, ring B 10, ring A 9 (28 of 255 were candidates)
+    (C) pair | end dist, end L, S | from step 5000: co-active sibling steps, locked (cos > 0.9) share, mean cos, steps with only one active | |dOm|, mean K (both members), |dOm| / K
+      0 | 0.457, 4186.2, 1.87 | 8845, 0.99, 0.99, 1250 | 0.0149, 0.278, 0.05
+      1 | 0.569, 0.0, 1.95 | 8721, 0.51, 0.57, 1591 | 0.0964, 0.279, 0.35
+      2 | 0.493, 240.0, 1.24 | 5820, 0.84, 0.91, 1610 | 0.0006, 0.251, 0.00
+      3 | 0.461, 0.1, 2.77 | 9877, 0.55, 0.64, 1085 | 0.0926, 0.286, 0.32
+      4 | 0.798, 2610.9, 2.27 | 8226, 0.99, 0.98, 1807 | 0.0163, 0.274, 0.06
+      5 | 0.447, 0.1, 2.39 | 9141, 0.63, 0.80, 1240 | 0.0661, 0.277, 0.24
+      6 | absent at the end
+      7 | 0.466, 0.6, 2.16 | 8674, 0.59, 0.75, 1366 | 0.0740, 0.283, 0.26
+    tree (top level): o0  s1  o3  s3  C0  C3  A0  A1  A2  A3  B2  B3  B0  B1  o7  s7  o4  s4  o5  s5  s0  o1  o2  C1  C2  s2
+  seed 2: same world as the scored run (bound|pair_dist|pair_L|families found|held back|tested|made|pair families found|held back|tested|made: 0|0.477819|574.199306|504|364|133|0|273|182|88|0)
+    (A) partner-pair families tested: n 88, min 0.0000, median 0.0000, max 0.0001; d <= 0.01 in 88, d <= 0.05 in 88 (100 %); contexts with d > 0.05, mean 0.00 of 10
+        other families tested: n 45, min 0.0000, median 0.0024, max 0.0049; d <= 0.01 in 45, d <= 0.05 in 45 (100 %)
+        made into nodes: none
+    (B) partner-pair components held back by closure: 182; the siblings with S > 0 that held them back: another sound 124, another object 105, ring A 19, domain C 16, ring B 12 (39 of 276 were candidates)
+    (C) pair | end dist, end L, S | from step 5000: co-active sibling steps, locked (cos > 0.9) share, mean cos, steps with only one active | |dOm|, mean K (both members), |dOm| / K
+      0 | 0.459, 3173.7, 2.26 | 10111, 1.00, 0.99, 1109 | 0.0134, 0.284, 0.05
+      1 | 0.548, 2.6, 0.82 | 5439, 0.82, 0.86, 1428 | 0.0999, 0.250, 0.40
+      2 | 0.511, 1404.8, 1.65 | 8240, 0.99, 0.98, 1734 | 0.0134, 0.273, 0.05
+      3 | 0.454, 2.8, 1.88 | 9346, 0.75, 0.91, 991 | 0.0443, 0.284, 0.16
+      4 | 0.439, 0.0, 2.94 | 10002, 0.58, 0.73, 1325 | 0.0764, 0.277, 0.28
+      5 | 0.515, 6.1, 1.21 | 5648, 0.69, 0.81, 1469 | 0.0706, 0.248, 0.28
+      6 | 0.449, 0.5, 2.10 | 9689, 0.73, 0.89, 2022 | 0.0449, 0.283, 0.16
+      7 | 0.447, 3.1, 2.71 | 8264, 0.80, 0.94, 1160 | 0.0353, 0.272, 0.13
+    tree (top level): o0  s0  B0  B1  B2  B3  A1  A3  C1  o2  s2  o1  s5  o7  s7  o4  s4  o3  s3  o6  s6  A2  C2  A0  o5  s1
+  seed 3: same world as the scored run (bound|pair_dist|pair_L|families found|held back|tested|made|pair families found|held back|tested|made: 0|0.492939|470.982693|576|372|172|1|245|171|74|0)
+    (A) partner-pair families tested: n 74, min 0.0000, median 0.0000, max 0.0000; d <= 0.01 in 74, d <= 0.05 in 74 (100 %); contexts with d > 0.05, mean 0.00 of 10
+        other families tested: n 98, min 0.0000, median 0.0000, max 0.0604; d <= 0.01 in 91, d <= 0.05 in 97 (99 %)
+        made into nodes: {C2,C3,C0,C1}@17000
+    (B) partner-pair components held back by closure: 171; the siblings with S > 0 that held them back: another object 132, another sound 126, ring B 7, domain C 6, ring A 4 (12 of 275 were candidates)
+    (C) pair | end dist, end L, S | from step 5000: co-active sibling steps, locked (cos > 0.9) share, mean cos, steps with only one active | |dOm|, mean K (both members), |dOm| / K
+      0 | 0.446, 9.5, 2.93 | 8412, 0.87, 0.96, 1653 | 0.0295, 0.285, 0.10
+      1 | 0.443, 4.6, 2.43 | 8833, 0.49, 0.57, 1028 | 0.1250, 0.282, 0.44
+      2 | 0.469, 1662.7, 2.12 | 9338, 0.99, 0.99, 1573 | 0.0090, 0.280, 0.03
+      3 | 0.486, 1936.1, 2.84 | 8314, 0.99, 0.99, 1074 | 0.0071, 0.273, 0.03
+      4 | 0.450, 148.2, 1.97 | 9128, 0.72, 0.89, 1537 | 0.0510, 0.286, 0.18
+      5 | 0.447, 1.2, 2.26 | 8895, 0.76, 0.92, 1187 | 0.0425, 0.286, 0.15
+      6 | 0.457, 0.3, 2.09 | 7935, 0.55, 0.72, 1807 | 0.0709, 0.258, 0.27
+      7 | 0.746, 5.3, 1.50 | 4946, 0.68, 0.78, 1273 | 0.0780, 0.246, 0.32
+    tree (top level): o6  s6  B0  B1  B2  B3  o3  s3  o4  s4  o7  s1  o5  s5  o2  s2  A0  A1  o0  s0  o1  A2  A3  N38{C2,C3,C0,C1}  s7
+  seed 4: same world as the scored run (bound|pair_dist|pair_L|families found|held back|tested|made|pair families found|held back|tested|made: 0|0.502748|737.172233|691|487|157|1|421|298|119|0)
+    (A) partner-pair families tested: n 119, min 0.0000, median 0.0000, max 0.0407; d <= 0.01 in 102, d <= 0.05 in 119 (100 %); contexts with d > 0.05, mean 0.00 of 10
+        other families tested: n 38, min 0.0000, median 0.0096, max 0.2746; d <= 0.01 in 20, d <= 0.05 in 37 (97 %)
+        made into nodes: {C3,C1,C0,C2}@28500
+    (B) partner-pair components held back by closure: 298; the siblings with S > 0 that held them back: another sound 241, another object 239, ring A 27, ring B 25, domain C 11 (32 of 543 were candidates)
+    (C) pair | end dist, end L, S | from step 5000: co-active sibling steps, locked (cos > 0.9) share, mean cos, steps with only one active | |dOm|, mean K (both members), |dOm| / K
+      0 | 0.771, 2.8, 1.78 | 8065, 0.70, 0.87, 1575 | 0.0565, 0.291, 0.19
+      1 | 0.545, 37.0, 0.77 | 5317, 0.86, 0.92, 1583 | 0.0469, 0.240, 0.20
+      2 | 0.450, 1564.1, 2.13 | 9438, 0.99, 0.99, 1641 | 0.0003, 0.271, 0.00
+      3 | 0.480, 0.6, 2.93 | 9784, 0.76, 0.92, 1415 | 0.0424, 0.278, 0.15
+      4 | 0.440, 0.0, 2.50 | 8443, 0.50, 0.57, 1860 | 0.0949, 0.271, 0.35
+      5 | 0.442, 1492.7, 2.46 | 9524, 0.99, 0.99, 1198 | 0.0095, 0.288, 0.03
+      6 | 0.445, 2474.7, 2.51 | 7602, 0.99, 0.99, 1429 | 0.0031, 0.270, 0.01
+      7 | 0.450, 325.5, 2.57 | 9331, 0.97, 0.98, 1303 | 0.0205, 0.283, 0.07
+    tree (top level): o0  s0  o7  A2  A0  o4  s4  B3  B0  o6  s6  o1  s2  s3  s5  o2  o5  o3  A3  s7  N69{C3,C1,C0,C2}  B1  B2  A1  s1
+  seed 5: same world as the scored run (bound|pair_dist|pair_L|families found|held back|tested|made|pair families found|held back|tested|made: 0|0.806819|152.026001|597|480|112|0|301|235|65|0)
+    (A) partner-pair families tested: n 65, min 0.0000, median 0.0000, max 0.0176; d <= 0.01 in 48, d <= 0.05 in 65 (100 %); contexts with d > 0.05, mean 0.00 of 10
+        other families tested: n 47, min 0.0000, median 0.0038, max 0.0300; d <= 0.01 in 42, d <= 0.05 in 47 (100 %)
+        made into nodes: none
+    (B) partner-pair components held back by closure: 235; the siblings with S > 0 that held them back: another object 187, another sound 182, domain C 24, ring A 10, ring B 10 (33 of 413 were candidates)
+    (C) pair | end dist, end L, S | from step 5000: co-active sibling steps, locked (cos > 0.9) share, mean cos, steps with only one active | |dOm|, mean K (both members), |dOm| / K
+      0 | 0.448, 0.0, 2.93 | 7792, 0.53, 0.60, 1527 | 0.0990, 0.283, 0.35
+      1 | 0.450, 0.3, 2.09 | 9639, 0.64, 0.80, 2023 | 0.0624, 0.274, 0.23
+      2 | 0.459, 0.3, 2.92 | 8673, 0.56, 0.69, 1077 | 0.0757, 0.266, 0.28
+      3 | 3.245, 0.1, 1.54 | 4251, 0.45, 0.45, 964 | 0.0415, 0.111, 0.37
+      4 | 0.476, 1035.0, 1.41 | 9369, 0.97, 0.98, 1542 | 0.0207, 0.285, 0.07
+      5 | 0.450, 67.9, 2.81 | 8920, 0.93, 0.97, 1222 | 0.0234, 0.283, 0.08
+      6 | 0.509, 107.4, 1.78 | 8628, 0.95, 0.95, 1137 | 0.0197, 0.268, 0.07
+      7 | 0.418, 5.2, 2.51 | 9519, 0.79, 0.94, 1184 | 0.0332, 0.261, 0.13
+    tree (top level): o0  B2  B3  B0  B1  s0  o7  s7  o1  s1  o5  o4  s4  C3  C2  C1  s5  o2  A2  s2  A3  A1  o6  s6  o3  s3  A0
+  seed 6: same world as the scored run (bound|pair_dist|pair_L|families found|held back|tested|made|pair families found|held back|tested|made: 2|0.529931|347.365082|535|342|132|3|305|179|66|2)
+    (A) partner-pair families tested: n 66, min 0.0000, median 0.0104, max 0.0962; d <= 0.01 in 32, d <= 0.05 in 64 (97 %); contexts with d > 0.05, mean 0.03 of 10
+        other families tested: n 66, min 0.0000, median 0.0000, max 0.4363; d <= 0.01 in 65, d <= 0.05 in 65 (98 %)
+        made into nodes: {o0,s3,s0,o3}@30000 {o0,s0}@34500 {s3,o3}@35500
+    (B) partner-pair components held back by closure: 179; the siblings with S > 0 that held them back: another sound 141, another object 135, domain C 11, ring A 9, a node 7, ring B 2 (10 of 305 were candidates)
+    (C) pair | end dist, end L, S | from step 5000: co-active sibling steps, locked (cos > 0.9) share, mean cos, steps with only one active | |dOm|, mean K (both members), |dOm| / K
+      0 | 0.452, 1204.7, 2.92 | 8719, 0.99, 0.99, 1639 | 0.0035, 0.285, 0.01
+      1 | 0.499, 2.8, 1.99 | 8076, 0.69, 0.87, 1203 | 0.0521, 0.284, 0.18
+      2 | 0.448, 514.2, 2.93 | 8573, 0.98, 0.98, 1515 | 0.0199, 0.285, 0.07
+      3 | 0.447, 1053.0, 2.86 | 7330, 0.99, 0.99, 1581 | 0.0066, 0.270, 0.02
+      4 | 0.448, 2.5, 2.17 | 7101, 0.79, 0.94, 1186 | 0.0365, 0.278, 0.13
+      5 | 0.443, 0.0, 2.93 | 9012, 0.63, 0.80, 649 | 0.0681, 0.285, 0.24
+      6 | 0.446, 0.0, 2.50 | 8778, 0.52, 0.61, 1465 | 0.0885, 0.276, 0.32
+      7 | 1.057, 1.6, 2.43 | 8762, 0.76, 0.93, 1282 | 0.0415, 0.283, 0.15
+    tree (top level): o1  s1  B2  B3  B0  B1  o6  s2  o5  s5  o4  s4  C1  o7  s7  A0  A2  o2  s6  A3  A1  N63{N67{o0,s0},N68{s3,o3}}  C2  C3  C0
+  seed 7: same world as the scored run (bound|pair_dist|pair_L|families found|held back|tested|made|pair families found|held back|tested|made: 0|0.465945|593.481719|590|338|245|1|296|189|106|0)
+    (A) partner-pair families tested: n 106, min 0.0000, median 0.0000, max 0.0000; d <= 0.01 in 106, d <= 0.05 in 106 (100 %); contexts with d > 0.05, mean 0.00 of 10
+        other families tested: n 139, min 0.0001, median 0.0054, max 0.0778; d <= 0.01 in 135, d <= 0.05 in 138 (99 %)
+        made into nodes: {B3,B0,B1,B2,A0,A1,A2,A3}@5000
+    (B) partner-pair components held back by closure: 189; the siblings with S > 0 that held them back: another sound 182, another object 109, domain C 17 (10 of 308 were candidates)
+    (C) pair | end dist, end L, S | from step 5000: co-active sibling steps, locked (cos > 0.9) share, mean cos, steps with only one active | |dOm|, mean K (both members), |dOm| / K
+      0 | 0.448, 0.0, 2.94 | 9265, 0.52, 0.57, 1384 | 0.1064, 0.287, 0.37
+      1 | 0.459, 13.0, 2.18 | 9435, 0.81, 0.95, 735 | 0.0327, 0.274, 0.12
+      2 | 0.454, 3814.5, 2.00 | 9885, 1.00, 1.00, 1199 | 0.0058, 0.276, 0.02
+      3 | 0.455, 43.5, 2.60 | 9019, 0.91, 0.97, 1471 | 0.0248, 0.281, 0.09
+      4 | 0.520, 6.7, 1.53 | 9212, 0.72, 0.90, 549 | 0.0475, 0.287, 0.17
+      5 | 0.484, 178.9, 1.36 | 8333, 0.97, 0.98, 1204 | 0.0208, 0.283, 0.07
+      6 | 0.443, 97.6, 2.57 | 7453, 0.71, 0.88, 831 | 0.0525, 0.294, 0.18
+      7 | absent at the end
+    tree (top level): o1  s1  s3  o0  s0  o5  s5  C2  C0  C1  o4  s2  o2  o7  o6  s6  s4  N31{B3,B0,B1,B2,A0,A1,A2,A3}  o3
+  seed 8: same world as the scored run (bound|pair_dist|pair_L|families found|held back|tested|made|pair families found|held back|tested|made: 0|0.448247|506.770233|509|398|107|0|236|172|63|0)
+    (A) partner-pair families tested: n 63, min 0.0000, median 0.0000, max 0.0116; d <= 0.01 in 61, d <= 0.05 in 63 (100 %); contexts with d > 0.05, mean 0.00 of 10
+        other families tested: n 44, min 0.0000, median 0.0067, max 0.0112; d <= 0.01 in 43, d <= 0.05 in 44 (100 %)
+        made into nodes: none
+    (B) partner-pair components held back by closure: 172; the siblings with S > 0 that held them back: another sound 137, another object 135, domain C 15, ring B 6, ring A 2 (6 of 295 were candidates)
+    (C) pair | end dist, end L, S | from step 5000: co-active sibling steps, locked (cos > 0.9) share, mean cos, steps with only one active | |dOm|, mean K (both members), |dOm| / K
+      0 | 0.446, 5.8, 2.25 | 8249, 0.78, 0.93, 2155 | 0.0345, 0.271, 0.13
+      1 | 0.441, 191.2, 2.93 | 10586, 0.95, 0.97, 1268 | 0.0210, 0.263, 0.08
+      2 | 0.447, 95.0, 2.18 | 9501, 0.55, 0.71, 1724 | 0.0726, 0.256, 0.28
+      3 | 0.458, 5.2, 2.41 | 8899, 0.78, 0.92, 1704 | 0.0392, 0.282, 0.14
+      4 | 0.456, 0.5, 2.03 | 7563, 0.61, 0.78, 1626 | 0.0671, 0.279, 0.24
+      5 | 0.447, 75.5, 2.09 | 10183, 0.86, 0.96, 1503 | 0.0299, 0.277, 0.11
+      6 | 0.446, 0.1, 2.22 | 8199, 0.64, 0.82, 1848 | 0.0621, 0.277, 0.22
+      7 | 0.445, 3680.8, 2.62 | 9739, 0.99, 0.98, 1510 | 0.0168, 0.271, 0.06
+    tree (top level): o2  s2  C2  C0  o6  s6  A0  A1  A2  A3  o5  s5  C1  s7  o3  s4  o4  C3  B0  B2  o1  o0  s0  s3  o7  s1
+  seed 9: same world as the scored run (bound|pair_dist|pair_L|families found|held back|tested|made|pair families found|held back|tested|made: 0|0.450340|439.445282|581|393|137|1|251|168|81|0)
+    (A) partner-pair families tested: n 81, min 0.0000, median 0.0000, max 0.0013; d <= 0.01 in 81, d <= 0.05 in 81 (100 %); contexts with d > 0.05, mean 0.00 of 10
+        other families tested: n 56, min 0.0008, median 0.0018, max 0.0779; d <= 0.01 in 44, d <= 0.05 in 55 (98 %)
+        made into nodes: {A0,A3,A1}@21500
+    (B) partner-pair components held back by closure: 168; the siblings with S > 0 that held them back: another object 131, another sound 128, domain C 15, ring B 11, ring A 9 (58 of 294 were candidates)
+    (C) pair | end dist, end L, S | from step 5000: co-active sibling steps, locked (cos > 0.9) share, mean cos, steps with only one active | |dOm|, mean K (both members), |dOm| / K
+      0 | 0.442, 0.4, 2.76 | 7933, 0.71, 0.89, 1901 | 0.0481, 0.265, 0.18
+      1 | absent at the end
+      2 | 0.449, 0.0, 2.23 | 9486, 0.50, 0.56, 620 | 0.1094, 0.278, 0.39
+      3 | 0.445, 1714.4, 2.31 | 7874, 0.99, 0.99, 1250 | 0.0033, 0.284, 0.01
+      4 | 0.447, 0.2, 2.00 | 8669, 0.59, 0.72, 888 | 0.0757, 0.278, 0.27
+      5 | 0.457, 0.7, 1.16 | 5721, 0.78, 0.85, 1003 | 0.1165, 0.257, 0.45
+      6 | 0.457, 1360.1, 2.93 | 7646, 0.98, 0.98, 1858 | 0.0115, 0.277, 0.04
+      7 | 0.455, 0.4, 1.99 | 8836, 0.65, 0.83, 1778 | 0.0624, 0.272, 0.23
+    tree (top level): o0  o6  s6  B2  B3  B0  B1  o3  s3  o2  s2  o4  s4  o7  s7  s5  C2  C3  C1  s0  N69{A0,A3,A1}  o1  A2  o5  C0
+Pooled over the 10 SUM-FB+ seeds:
+  (A) partner-pair families at the continuation test: n 797, min 0.0000, median 0.0000, max 0.0962; d <= 0.01 in 702, d <= 0.05 in 794 (100 %); contexts with d > 0.05, mean 0.00 of 10
+      other families at the continuation test: n 672, min 0.0000, median 0.0035, max 0.4363; d <= 0.01 in 594, d <= 0.05 in 667 (99 %)
+  (B) partner-pair components held back by closure: 1881; held back by: another sound 1464, another object 1394, domain C 155, ring A 100, ring B 89, a node 24 (236 of 3226 blockers were candidates)
+  (C) phase locks of pairs, by |dOm| / K (pairs with at least 100 co-active steps from step 5000): bin, pairs, mean locked share, mean end L is not pooled
+      |dOm|/K in [0, 0.25): 58 pairs, mean locked share 0.84
+      |dOm|/K in [0.25, 0.5): 19 pairs, mean locked share 0.58
+      |dOm|/K in [0.5, 1): 0 pairs, mean locked share -
+      |dOm|/K in [1, 2): 0 pairs, mean locked share -
+      |dOm|/K in [2, inf): 0 pairs, mean locked share -
+      captured pairs (end dist < 0.6): 69; locked share < 0.5 in 1; their mean K 0.275 and mean |dOm| 0.0449
+  reruns identical to the scored runs: 10 of 10
+
+Run at 2026-11-27 03:04 UTC, 486 s

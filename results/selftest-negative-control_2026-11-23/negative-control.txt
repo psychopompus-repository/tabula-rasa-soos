@@ -1,0 +1,13 @@
+Negative control: one reference number changed (armB_seed4_samples.csv line 3, births -> 999999). Expected FAIL, exit 1.
+Changed line was: 20000006,55897,1327,0.9414,31.02,0.10279,138,267,0.00000,0.00000,1.00000,12,29.169,31,32174,0.03882,0.42325,0.8800,H
+
+World OS self-test: re-run of the 2026-11-22 plumbing test, compared with the Windows reference.
+Runtime: .NET 10.0.7; OS: Microsoft Windows 10.0.19045; arch: X64; cores: 8
+Reference: <local path>
+Files identical after normalisation: 89 of 90; different: 1; missing: 0.
+  DIFFERENT armB_seed4_samples.csv (first at line 3: reference "20000006,999999,1327,0.9414,31.02,0.10279,138,267,0.00000,0.00000,1.00000,12,29.169,31,32174,0.03882,0.42325,0.8800,H" vs here "20000006,55897,1327,0.9414,31.02,0.10279,138,267,0.00000,0.00000,1.00000,12,29.169,31,32174,0.03882,0.42325,0.8800,H")
+RESULT: FAIL. This machine does not reproduce the Windows worlds. Its runs are still valid worlds, but they are NOT
+the same worlds as those made on Windows, and must not be pooled with them or used to check them.
+Started 2026-11-23 20:03 UTC. Run at 2026-11-23 20:03 UTC
+exit code: 1
+CONTROL OK: the self-test detected the change.

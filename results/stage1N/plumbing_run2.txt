@@ -1,0 +1,11 @@
+Stage 1N plumbing test (not scored): 8888904 units (1.0 % of a scored run), seed 0
+  N-A: 4.2 s, rounds 13314, births 29288, N 576, code occupancy 0.347, mean length 39.5; deaths: exhaustion 27227 (94.8 %), errors 1486, reaper 0; ledger max |res| 0, min store 0; N-S1 PASS, N-S3 PASS
+      estimated time for a full scored run: 7 min
+  N-B: 2.5 s, rounds 11418, births 14042, N 436, code occupancy 0.264, mean length 39.7; deaths: exhaustion 13433 (98.7 %), errors 174, reaper 0; ledger max |res| 0, min store 0; N-S1 PASS, N-S3 PASS
+      estimated time for a full scored run: 4 min
+  N-C: 3.9 s, rounds 12965, births 27462, N 622, code occupancy 0.362, mean length 38.2; deaths: exhaustion 25335 (94.4 %), errors 1506, reaper 0; ledger max |res| 0, min store 0; N-S1 PASS, N-S3 PASS
+      estimated time for a full scored run: 7 min
+  N-A3: 3.6 s, rounds 12530, births 32300, N 1060, code occupancy 0.371, mean length 22.9; deaths: exhaustion 30484 (97.6 %), errors 757, reaper 0; ledger max |res| 0, min store 0; N-S1 PASS, N-S3 PASS
+      estimated time for a full scored run: 6 min
+
+Run at 2026-11-28 05:06 UTC; source SHA-256 F3B042F30CCB0C2B60098D90C1A5B87DA993710C52D80F4526BD739C8A2B28DE

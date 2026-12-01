@@ -1,0 +1,8 @@
+Runtime: .NET 10.0.7; OS: Microsoft Windows 10.0.19045; arch: X64; cores: 8
+Random layout: _impl:System.Random+CompatSeedImpl{_prng{_inext:Int32,_inextp:Int32,_seedArray:Int32[]}}
+C1 arm 0 S2 seed 0 mu 0.002: T = 30000000, state 1657642 bytes, read-back identical True; straight 309892D98CAEC071 (round 91699, births 214608) vs restored 309892D98CAEC071 (round 91699, births 214608): PASS
+C1 arm 0 S3 seed 1 mu 0.002: T = 30000000, state 2216245 bytes, read-back identical True; straight ACB7095116BC2A06 (round 92833, births 302846) vs restored ACB7095116BC2A06 (round 92833, births 302846): PASS
+C1 arm 0 S2 seed 1 mu 0: T = 30000000, state 2028631 bytes, read-back identical True; straight BDCDC8AF460FE091 (round 94944, births 197553) vs restored BDCDC8AF460FE091 (round 94944, births 197553): PASS
+C1 arm 1 S2 seed 3 mu 0.002: T = 30000000, state 1180610 bytes, read-back identical True; straight 6444DC7CC276DEF0 (round 80265, births 118145) vs restored 6444DC7CC276DEF0 (round 80265, births 118145): PASS
+C1 arm 2 S2 seed 4 mu 0.002: T = 30000000, state 1404787 bytes, read-back identical True; straight 7F219E0BA7105702 (round 83504, births 150585) vs restored 7F219E0BA7105702 (round 83504, births 150585): PASS
+Run at 2026-11-28 07:03 UTC

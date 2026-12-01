@@ -1,0 +1,8 @@
+Smoke (code test, not a check): v0.3 fingerprint A272D08720648BF1, v0.5 CTRL on v0.3 streams A272D08720648BF1 -> identical
+  SUM-FB- v0.4 53A514383BDF2AE3, v0.5 53A514383BDF2AE3 -> identical (expected)
+  SUM-FB+ v0.4 B9E62B6856DB8C6B, v0.5 70DA7B393F09FC72 -> different (expected)
+  arm CTRL: 2000 steps in 15 s, concepts 28
+  arm SUM: 2000 steps in 5 s, concepts 29
+  arm SUMminus: 2000 steps in 4 s, concepts 28
+  arm MAX: 2000 steps in 4 s, concepts 28
+Run at 2026-11-26 16:30 UTC, 73 s

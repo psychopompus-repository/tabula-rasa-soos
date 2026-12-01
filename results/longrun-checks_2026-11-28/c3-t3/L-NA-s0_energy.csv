@@ -1,0 +1,3 @@
+clock,round,N,code_cells,code_occupancy,mem_fill,income_per_cell,deaths_exhaust,deaths_errors,deaths_reaper,upkeep_share,mean_lifespan_of_deaths,mean_store,ctx
+10000000,14939,612,24031,0.3667,0.6982,10.1177,30541,1678,0,0.7236,274.89,135.5,L
+20000000,29753,582,23022,0.3513,0.6768,10.5612,30091,2005,0,0.7214,273.51,110.1,L

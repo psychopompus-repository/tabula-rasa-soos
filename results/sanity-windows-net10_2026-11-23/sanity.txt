@@ -1,0 +1,16 @@
+Runtime: .NET 10.0.7; OS: Microsoft Windows 10.0.19045; arch: X64; cores: 8
+World OS stages 0-1, sanity checks (design section 8).
+Ancestor: 40 cells: 1 1 1 0 findb 0 0 0 1 movBA findf 0 0 1 1 sub alloc 1 0 1 0 copy dec ifnz jmpb 0 1 0 1 gate divide jmpb 0 0 0 1 1 1 0 0
+  S3 ancestor sandbox t_L = 174 (174 derived), t_H = 340 (340 derived) PASS
+  S1 arm A: first 5 children at mu = 0 are exact 40-cell copies PASS
+  S1 arm B: first 5 children at mu = 0 are exact 40-cell copies PASS
+  S1 arm C: first 5 children at mu = 0 are exact 40-cell copies PASS
+  S2 arm B, seed 3, 3e7 units, run twice: fingerprints 92B17F0AB83F3E6D / 92B17F0AB83F3E6D (births 83854 / 83854) PASS
+  S2 arm C, seed 3, 3e7 units, run twice: fingerprints 615CC29412D8C8D5 / 615CC29412D8C8D5 (births 138606 / 138606) PASS
+Totals: 6 pass, 0 fail.
+
+Speed test (1e8 world time units per arm, seed 9):
+arm A: 1.00E+008 units in 9.2 s = 1.09E+007 units/s; births 463655, N 893, extinct False
+arm B: 1.00E+008 units in 6.9 s = 1.44E+007 units/s; births 236990, N 1444, extinct False
+arm C: 1.00E+008 units in 12.3 s = 8.16E+006 units/s; births 503375, N 1388, extinct False
+Run at 2026-11-23 20:02 UTC

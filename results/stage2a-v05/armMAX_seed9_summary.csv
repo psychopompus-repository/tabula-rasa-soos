@@ -1,0 +1,2 @@
+arm,seed,pairs_bound,top_nodes,meanE,cand_created,cand_deleted,nodes_made,live_concepts,live_nodes,dAB,gAB,gAB_dihedral,dAC,clusters,pattern_concepts,pairsS_pos,objS_neg,obj_pairs,meanS_pair,meanS_obj
+MAX,9,5,5,0.848115,43,15,33,61,33,0.131220,2013,0,0.069045,17,28,8,28,28,2.4433,-2.3227

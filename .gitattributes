@@ -1,0 +1,2 @@
+# Keep every file byte-exact on every OS: the designs and results cite SHA-256 hashes of the sources and outputs.
+* -text

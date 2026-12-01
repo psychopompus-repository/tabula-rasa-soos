@@ -1,0 +1,31 @@
+# world.service - World OS job queue. Written 2026-11-23. Installed by install-world.sh.
+# Starts at boot, restarts if it fails, and runs with no network at all (PrivateNetwork=yes),
+# no write access outside /var/lib/world, and no way to gain privileges.
+[Unit]
+Description=World OS job queue (stage 1 replicators, later stages)
+After=local-fs.target
+RequiresMountsFor=/var/lib/world /opt/world
+
+[Service]
+Type=simple
+User=world
+Group=world
+ExecStart=/opt/world/world-queue.sh
+Restart=on-failure
+RestartSec=30
+Environment=HOME=/var/lib/world
+Environment=DOTNET_ROOT=/opt/world/dotnet
+Environment=DOTNET_gcServer=0
+PrivateNetwork=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+ReadWritePaths=/var/lib/world
+
+[Install]
+WantedBy=multi-user.target

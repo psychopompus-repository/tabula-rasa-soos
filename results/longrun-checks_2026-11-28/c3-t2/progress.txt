@@ -1,0 +1,3 @@
+2026-11-28 07:04:24 UTC started: 7 worlds, epoch length 10000000 units, 7 threads; random layout _impl:System.Random+CompatSeedImpl{_prng{_inext:Int32,_inextp:Int32,_seedArray:Int32[]}}
+2026-11-28 07:04:28 UTC epoch 1 done in 3 s; L-NA-s0 N 611 len 39.3 M 10.93; L-NA-s1 N 580 len 39.5 M Infinity; L-NA-s2 N 508 len 39.3 M 11.38; L-NA3-s0 N 827 len 22.9 M 7.95; L-NA3-s1 N 745 len 30.9 M 10.89; L-null-s0 N 650 len 40.0 M Infinity; L-null-s1 N 597 len 40.0 M Infinity;
+2026-11-28 07:04:28 UTC PAUSED: T2 disk: 9637679104 bytes free, below 9223372036854775807

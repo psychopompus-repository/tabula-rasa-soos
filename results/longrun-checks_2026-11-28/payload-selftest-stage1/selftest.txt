@@ -1,0 +1,6 @@
+World OS self-test: re-run of the 2026-11-22 plumbing test, compared with the Windows reference.
+Runtime: .NET 10.0.7; OS: Microsoft Windows 10.0.19045; arch: X64; cores: 8
+Reference: <local path>
+Files identical after normalisation: 90 of 90; different: 0; missing: 0.
+RESULT: PASS. This machine reproduces the Windows worlds; its runs can be compared with runs made there.
+Started 2026-11-28 07:12 UTC. Run at 2026-11-28 07:12 UTC

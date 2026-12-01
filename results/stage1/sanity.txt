@@ -1,0 +1,16 @@
+World OS stages 0-1, sanity checks (design section 8).
+Ancestor: 40 cells: 1 1 1 0 findb 0 0 0 1 movBA findf 0 0 1 1 sub alloc 1 0 1 0 copy dec ifnz jmpb 0 1 0 1 gate divide jmpb 0 0 0 1 1 1 0 0
+  S3 ancestor sandbox t_L = 174 (174 derived), t_H = 340 (340 derived) PASS
+  S1 arm A: first 5 children at mu = 0 are exact 40-cell copies PASS
+  S1 arm B: first 5 children at mu = 0 are exact 40-cell copies PASS
+  S1 arm C: first 5 children at mu = 0 are exact 40-cell copies PASS
+  S2 arm B, seed 3, 3e7 units, run twice: fingerprints 92B17F0AB83F3E6D / 92B17F0AB83F3E6D (births 83854 / 83854) PASS
+  S2 arm C, seed 3, 3e7 units, run twice: fingerprints 615CC29412D8C8D5 / 615CC29412D8C8D5 (births 138606 / 138606) PASS
+Totals: 6 pass, 0 fail.
+
+Speed test (1000000 world time units per arm, seed 9):
+arm A: 1.00E+006 units in 0.1 s = 1.26E+007 units/s; births 4541, N 831, extinct False
+arm B: 1.00E+006 units in 0.0 s = 2.04E+007 units/s; births 2607, N 1061, extinct False
+arm C: 1.00E+006 units in 0.0 s = 2.13E+007 units/s; births 2670, N 1062, extinct False
+
+Run at 2026-11-26 02:05 UTC

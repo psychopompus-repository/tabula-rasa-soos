@@ -1,0 +1,13 @@
+NESS toy checks TN1-TN6 (design v0.1 section 7b), base seed 2
+
+TN1a  3-state ring: exact sigma = 2.07944, estimate = 2.07815  (rel. err -0.00062)  PASS
+TN1b  coarse {0,1}|{2}: n_AB = 83671, n_BA = 83671, sigma_c = 0 (must be |.| < 0.02)  PASS
+TN2   free rotor: exact sigma = 1.97392, estimate = 1.98055  (rel. err 0.00335994)  PASS
+TN3   drifting (dw=0.1): exact J = 0.0146014, exact sigma = 4.58715, estimate = 4.59013  (rel. err 0.000648533); J vs deterministic limit 0.0145868 (rel. 0.000998463)  PASS
+TN3   locked (dw=0.03): exact J = 3.27467E-05, exact sigma = 0.0030863, estimate = 5.87667E-05  (|diff| = 0.00302754, limit 1% of free-rotor 0.45 = 0.0045)  PASS
+TN4   gradient drive: exact sigma = 0, estimate = 4.01885E-05  PASS
+TN5   killed OU: exact mean lifetime = 22.0277, estimate = 22.2295  (rel. err 0.00916429)  PASS
+TN6   store with upkeep: exact tau_persist = 104.359, tau_relax = 11, M = 2.24994; estimates 104.709, 11, M = 2.25329  (rel. err 0.00149106)  PASS
+
+Run at 2026-11-28 04:06 UTC, 88.3 s
+Source SHA-256: CA5E330BEF76AE8A94819C2644E045F060B22CA86A6F9163CF16DD3E19FF361A

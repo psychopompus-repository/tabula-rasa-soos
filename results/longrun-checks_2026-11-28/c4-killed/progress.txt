@@ -1,0 +1,10 @@
+2026-11-28 07:05:15 UTC started: 7 worlds, epoch length 20000000 units, 7 threads; random layout _impl:System.Random+CompatSeedImpl{_prng{_inext:Int32,_inextp:Int32,_seedArray:Int32[]}}
+2026-11-28 07:05:22 UTC epoch 1 done in 7 s; L-NA-s0 N 582 len 39.6 M Infinity; L-NA-s1 N 531 len 38.3 M 10.16; L-NA-s2 N 606 len 39.8 M Infinity; L-NA3-s0 N 1098 len 23.0 M 7.49; L-NA3-s1 N 740 len 30.9 M 9.11; L-null-s0 N 628 len 40.0 M Infinity; L-null-s1 N 643 len 40.0 M Infinity;
+2026-11-28 07:05:28 UTC epoch 2 done in 6 s; L-NA-s0 N 609 len 39.4 M 12.08; L-NA-s1 N 598 len 38.6 M Infinity; L-NA-s2 N 642 len 38.8 M 11.26; L-NA3-s0 N 1115 len 23.0 M 7.66; L-NA3-s1 N 878 len 27.0 M 8.04; L-null-s0 N 620 len 40.0 M Infinity; L-null-s1 N 551 len 40.0 M Infinity;
+2026-11-28 07:05:28 UTC horizon E2 reached; checkpoint archived
+2026-11-28 07:05:37 UTC resumed from checkpoint.bin at epoch 2; output files cut back to that checkpoint
+2026-11-28 07:05:43 UTC epoch 3 done in 7 s; L-NA-s0 N 628 len 39.7 M 11.89; L-NA-s1 N 718 len 34.0 M 10.88; L-NA-s2 N 605 len 38.0 M 9.99; L-NA3-s0 N 1152 len 23.0 M 8.61; L-NA3-s1 N 1057 len 23.0 M 7.57; L-null-s0 N 488 len 40.0 M Infinity; L-null-s1 N 609 len 40.0 M Infinity;
+2026-11-28 07:05:50 UTC epoch 4 done in 7 s; L-NA-s0 N 618 len 39.4 M Infinity; L-NA-s1 N 829 len 32.9 M 11.36; L-NA-s2 N 721 len 38.7 M 11.98; L-NA3-s0 N 1195 len 23.0 M 9.70; L-NA3-s1 N 1196 len 23.0 M 11.10; L-null-s0 N 610 len 40.0 M Infinity; L-null-s1 N 599 len 40.0 M Infinity;
+2026-11-28 07:05:57 UTC epoch 5 done in 7 s; L-NA-s0 N 671 len 38.6 M 10.85; L-NA-s1 N 888 len 31.8 M 10.26; L-NA-s2 N 752 len 35.8 M 12.14; L-NA3-s0 N 1148 len 21.0 M 7.29; L-NA3-s1 N 1173 len 23.0 M 10.53; L-null-s0 N 594 len 40.0 M Infinity; L-null-s1 N 622 len 40.0 M Infinity;
+2026-11-28 07:06:05 UTC epoch 6 done in 8 s; L-NA-s0 N 770 len 36.9 M 10.80; L-NA-s1 N 806 len 31.9 M 8.90; L-NA-s2 N 677 len 35.6 M 10.49; L-NA3-s0 N 1089 len 20.9 M 7.36; L-NA3-s1 N 1189 len 23.0 M 8.99; L-null-s0 N 603 len 40.0 M Infinity; L-null-s1 N 610 len 40.0 M Infinity;
+2026-11-28 07:06:05 UTC reached 6 epochs; stopped (test runs only; the registered run has no end)

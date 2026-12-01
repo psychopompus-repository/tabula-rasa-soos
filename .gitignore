@@ -1,0 +1,8 @@
+# third-party binaries and build outputs are never committed
+linux/downloads/
+linux/build/
+*.dll
+*.exe
+*.tar.gz
+bin/
+obj/

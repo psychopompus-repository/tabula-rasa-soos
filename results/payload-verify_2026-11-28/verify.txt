@@ -1,0 +1,13 @@
+Payload verify, 2026-11-28 07:14 UTC
+World OS payload, built 2026-11-28 07:14 UTC
+Compiler: csc.exe 4.8.9232.0 built by: NET481REL1LAST_C (C# 5), /optimize+ (this compiler has no /deterministic, so world.dll's bytes change per build; the source hash below is what identifies it), references from .NET runtime 10.0.7
+Target runtime: Microsoft.NETCore.App 10.0.x (rollForward LatestPatch), invariant globalization
+WorldOS.cs SHA-256: 6fbbd150d6e1933b93c1df07d59b72d5ce7f905f59fed6d5658010b2b29b6960 (stage 1's world: the file of the plumbing test and the stage 1 runs, a7c5071c..., plus the scoring and rerun code added 2026-11-26; recorded in STAGE-0-1_design_v0.1 as 6fbbd150...)
+WorldOS1N.cs SHA-256: fd0a1a90d6f728346208bb7e34dd637ee9b3d7b6764993e89fa53d314ee5462a (stage 1N's world; FC2F1A15... plus only the keyword 'partial')
+WorldOS1NLong.cs SHA-256: fccc9ef3564188d50f31f9f7624738f9154ca622ec805c6f86d9bd38e14e2668 (1N-L: epochs, checkpoints, the automatic pause)
+1N-L self-test reference: present
+Linux runtime tarball: dotnet-runtime-10.0.7-linux-x64.tar.gz SHA-256 825c0e34e405314c225713990601908435cb9b10cd2292fc1174eb0cde513f87
+selftest exit 0: RESULT: PASS. This machine reproduces the Windows worlds; its runs can be compared with runs made there.
+selftest1n exit 0: RESULT: PASS. This machine reproduces the 1N-L reference worlds.
+checks1n exit 0: Totals: 5 pass, 0 fail.
+Payload files (SHA256SUMS lines): 125

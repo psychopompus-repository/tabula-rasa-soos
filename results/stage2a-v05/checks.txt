@@ -1,0 +1,16 @@
+World OS stage 2a checks, design v0.5 section 2 (T1a, T1b, T5, T2, T2-, T3, T4).
+  T4a relabelled copy: min d = 0.00E+000 at map 2031 (known map 2031) PASS
+  T4b unrelated random matrix: min d over all 24 maps = 0.1205 (> 0) PASS
+  T4c symmetric ring against itself: 8 maps give d = 0, of which 8 dihedral (expect 8 and 8) PASS
+  T3 determinism, SUM-FB+, seed 3, 5000 steps, twice: 521EFCF827D31FB5 / 521EFCF827D31FB5 PASS
+  T2 SUM-FB+, frozen focus, fixed scene: mean E over steps 150-200 = 3.615E-002, before freezing 5.609E-001 (needs < 10 %: 6.45 %) PASS
+  T2- SUM-FB- (control), frozen focus, fixed scene: mean E over steps 150-200 = 3.607E-002, before freezing 3.081E-001 (needs < 10 %: 11.71 %) FAIL
+  T1a detail (CTRL clusters at 0.3): 100:1(v0.3 1) 101:1(v0.3 1) 102:1(v0.3 1) 103:1(v0.3 1) 104:1(v0.3 1) 105:1(v0.3 1) 106:1(v0.3 1) 107:1(v0.3 1) 108:2(v0.3 2) 109:1(v0.3 1)
+  T1b detail (SUM-FB+): 100:17 clusters/27 concepts 101:19 clusters/27 concepts 102:17 clusters/27 concepts 103:12 clusters/27 concepts 104:20 clusters/28 concepts 105:19 clusters/28 concepts 106:19 clusters/27 concepts 107:18 clusters/28 concepts 108:19 clusters/27 concepts 109:20 clusters/28 concepts
+  T5 detail (SUM-FB+, S at the end): 100:pairs+7/8 obj-28/28 (mean S pair 2.25, obj -2.51) 101:pairs+8/8 obj-28/28 (mean S pair 2.15, obj -2.05) 102:pairs+8/8 obj-28/28 (mean S pair 2.39, obj -2.39) 103:pairs+8/8 obj-28/28 (mean S pair 2.37, obj -2.65) 104:pairs+8/8 obj-28/28 (mean S pair 2.34, obj -2.45) 105:pairs+8/8 obj-28/28 (mean S pair 2.41, obj -2.41) 106:pairs+7/8 obj-21/21 (mean S pair 2.40, obj -2.38) 107:pairs+8/8 obj-28/28 (mean S pair 2.37, obj -2.39) 108:pairs+8/8 obj-28/28 (mean S pair 2.37, obj -2.41) 109:pairs+8/8 obj-28/28 (mean S pair 2.31, obj -2.65)
+  T1a CTRL reproduces v0.3's T1 cluster counts seed by seed in 10/10 (needs 10) PASS
+  T1b SUM-FB+: >= 4 clusters with >= 20 of 28 pattern concepts in 10/10 (needs >= 9) PASS
+  T5 S(o_k,s_k) > 0 for >= 7 of 8 pairs and S < 0 for >= 90 % of the 28 object pairs in 9/10 (needs >= 9) PASS
+Totals: 8 pass, 1 fail.
+
+Run at 2026-11-26 16:51 UTC, 1230 s

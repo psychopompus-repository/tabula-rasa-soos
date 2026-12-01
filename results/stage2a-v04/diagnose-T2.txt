@@ -1,0 +1,7 @@
+T2 diagnosis (not a check): mean E over the 50 steps before freezing, and over steps 150-200 after; active concepts (a > 0.05) at the end
+  CTRL FB+ (v0.3 streams, as v0.3's T2)    before 9.567E-004  after 1.369E-003  ratio  143.10 %  active 22 (of which a > 0.95: 22), concepts 54
+  CTRL FB+ (v0.4 streams)                  before 2.077E-003  after 1.119E-003  ratio   53.89 %  active 18 (of which a > 0.95: 18), concepts 57
+  SUM FB+                                  before 1.062E+000  after 6.540E-001  ratio   61.59 %  active 4 (of which a > 0.95: 2), concepts 40
+  SUM FB-                                  before 5.765E-001  after 3.654E-002  ratio    6.34 %  active 4 (of which a > 0.95: 2), concepts 40
+  MAX FB+                                  before 9.831E-001  after 6.598E-001  ratio   67.12 %  active 4 (of which a > 0.95: 2), concepts 34
+Run at 2026-11-26 16:04 UTC

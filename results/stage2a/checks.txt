@@ -1,0 +1,12 @@
+World OS stage 2a checks (design v0.3, section 5, with Amendment 1).
+  T4a relabelled copy: min d = 0.00E+000 at map 2031 (known map 2031) PASS
+  T4b unrelated random matrix: min d over all 24 maps = 0.1205 (> 0) PASS
+  T4c symmetric ring against itself: 8 maps give d = 0, of which 8 dihedral (expect 8 and 8) PASS
+  T3 determinism, seed 3, 5000 steps, twice: 090A49C1E822F920 / 090A49C1E822F920 PASS
+  T2 frozen focus, fixed scene: mean E over steps 150-200 = 3.551E-004, before freezing 1.582E-002 (needs < 10 %: 2.25 %) PASS
+  T1 detail (off: max distance to the common centre; on: clusters at 0.3): off0:0.000 on0:1 off1:0.000 on1:1 off2:0.000 on2:1 off3:0.000 on3:1 off4:0.000 on4:1 off5:0.000 on5:1 off6:0.014 on6:1 off7:0.068 on7:1 off8:0.005 on8:2 off9:0.000 on9:1
+  T1 off: all 28 within 0.1 of a common point in 0/10 (needs >= 9) FAIL
+  T1 on: at least 4 clusters in 0/10 (needs >= 9) FAIL
+Totals: 5 pass, 2 fail.
+
+Run at 2026-11-26 03:10 UTC, 1751 s

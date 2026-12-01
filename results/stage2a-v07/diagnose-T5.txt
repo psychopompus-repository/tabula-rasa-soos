@@ -1,0 +1,53 @@
+T5 diagnosis (not scoring): T1b's SUM-FB+ worlds, seeds 100-109, 50000 steps, rerun deterministically
+  seed 100: T5 counts pairs+7/8, obj-28/28; pattern concepts 27/28; nodes made 1; node deletions 0
+    sources with no live concept at the end: s2
+    deletions by source: o3 x1 (last 2000), s1 x17 (last 48801), s2 x18 (last 50000), s5 x1 (last 2101), A0 x1 (last 2251), A1 x18 (last 48000), A2 x19 (last 48000), A3 x18 (last 48000), B0 x1 (last 2251), B1 x1 (last 2251), C1 x1 (last 3000), C3 x1 (last 3000)
+    pairs: 0:S 2.55, 1:S 1.12 (a candidate), 2:absent, 3:S 2.92, 4:S 2.69, 5:S 1.76, 6:S 2.24, 7:S 2.18
+    object pairs with S >= 0: none
+  seed 101: T5 counts pairs+8/8, obj-28/28; pattern concepts 28/28; nodes made 4; node deletions 0
+    sources with no live concept at the end: none
+    deletions by source: o3 x1 (last 2000), o4 x17 (last 48851), s1 x3 (last 8500), s4 x10 (last 27301), s6 x9 (last 23901), A0 x19 (last 48500), A1 x19 (last 48500), A2 x3 (last 7500), B1 x12 (last 33201), B2 x3 (last 9000), B3 x3 (last 9000)
+    pairs: 0:S 2.56, 1:S 2.90, 2:S 2.31, 3:S 1.73, 4:S 0.73 (a candidate), 5:S 2.23, 6:S 1.86, 7:S 2.34
+    object pairs with S >= 0: none
+  seed 102: T5 counts pairs+7/8, obj-28/28; pattern concepts 27/28; nodes made 0; node deletions 0
+    sources with no live concept at the end: C3
+    deletions by source: o6 x16 (last 49500), s6 x17 (last 48500), A0 x1 (last 2500), A1 x1 (last 2500), B1 x5 (last 12500), C0 x20 (last 49500), C3 x18 (last 50000)
+    pairs: 0:S 2.15, 1:S 2.93, 2:S 1.73, 3:S 2.93, 4:S 2.93, 5:S 1.35, 6:S -1.00 (a candidate), 7:S 2.93
+    object pairs with S >= 0: none
+  seed 103: T5 counts pairs+8/8, obj-28/28; pattern concepts 28/28; nodes made 2; node deletions 0
+    sources with no live concept at the end: none
+    deletions by source: o7 x2 (last 6500), s3 x19 (last 48601), B0 x2 (last 5000), B2 x2 (last 5000), C3 x11 (last 30000)
+    pairs: 0:S 2.53, 1:S 2.93, 2:S 1.88, 3:S 1.36 (a candidate), 4:S 1.95, 5:S 2.32, 6:S 2.92, 7:S 1.81
+    object pairs with S >= 0: none
+  seed 104: T5 counts pairs+6/8, obj-28/28; pattern concepts 24/28; nodes made 2; node deletions 0
+    sources with no live concept at the end: s0 s3 C1 C2
+    deletions by source: o3 x1 (last 2000), o4 x16 (last 47901), s0 x19 (last 50000), s3 x17 (last 48000), s4 x17 (last 47901), A0 x3 (last 7251), A1 x4 (last 9500), C1 x18 (last 50000), C2 x17 (last 49500)
+    pairs: 0:absent, 1:S 2.94, 2:S 2.61, 3:absent, 4:S 1.13 (a candidate), 5:S 1.52, 6:S 2.94, 7:S 2.25
+    object pairs with S >= 0: none
+  seed 105: T5 counts pairs+8/8, obj-28/28; pattern concepts 28/28; nodes made 1; node deletions 0
+    sources with no live concept at the end: none
+    deletions by source: o6 x16 (last 49000), s6 x17 (last 49000), B1 x2 (last 5000), C2 x1 (last 3500), C3 x1 (last 3500)
+    pairs: 0:S 2.49, 1:S 2.36, 2:S 2.66, 3:S 1.90, 4:S 2.94, 5:S 2.07, 6:S 0.54 (a candidate), 7:S 2.24
+    object pairs with S >= 0: none
+  seed 106: T5 counts pairs+7/8, obj-21/21; pattern concepts 27/28; nodes made 0; node deletions 0
+    sources with no live concept at the end: o7
+    deletions by source: o7 x17 (last 50000), s3 x1 (last 2000), B2 x3 (last 8251), C0 x18 (last 48801), C2 x16 (last 48801)
+    pairs: 0:S 2.68, 1:S 1.95, 2:S 1.87, 3:S 2.61, 4:S 2.94, 5:S 2.93, 6:S 1.81, 7:absent
+    object pairs with S >= 0: none
+  seed 107: T5 counts pairs+8/8, obj-28/28; pattern concepts 28/28; nodes made 2; node deletions 0
+    sources with no live concept at the end: none
+    deletions by source: o0 x15 (last 48801), s0 x18 (last 48801), s6 x1 (last 2500)
+    pairs: 0:S 1.33 (a candidate), 1:S 2.93, 2:S 2.89, 3:S 2.20, 4:S 2.33, 5:S 2.19, 6:S 1.69, 7:S 2.21
+    object pairs with S >= 0: none
+  seed 108: T5 counts pairs+7/8, obj-28/28; pattern concepts 26/28; nodes made 0; node deletions 0
+    sources with no live concept at the end: s5 B0
+    deletions by source: o5 x17 (last 48451), s5 x17 (last 49500), A0 x2 (last 6051), A1 x9 (last 24000), A3 x18 (last 48451), B0 x16 (last 48451)
+    pairs: 0:S 2.93, 1:S 2.30, 2:S 1.60, 3:S 1.99, 4:S 2.38, 5:absent, 6:S 2.10, 7:S 2.70
+    object pairs with S >= 0: none
+  seed 109: T5 counts pairs+7/8, obj-28/28; pattern concepts 27/28; nodes made 0; node deletions 0
+    sources with no live concept at the end: s3
+    deletions by source: o1 x6 (last 16000), o3 x18 (last 47000), o7 x1 (last 2500), s0 x18 (last 48301), s1 x6 (last 16000), s2 x4 (last 9500), s3 x18 (last 49500), A0 x4 (last 10251), A1 x4 (last 10251), A3 x4 (last 10000), C0 x3 (last 7451)
+    pairs: 0:S 1.18 (a candidate), 1:S 2.19, 2:S 2.02, 3:absent, 4:S 1.99, 5:S 2.37, 6:S 2.18, 7:S 2.49
+    object pairs with S >= 0: none
+
+Run at 2026-11-27 01:30 UTC, 479 s

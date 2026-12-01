@@ -1,0 +1,6 @@
+World OS 1N-L self-test: the 7 registered worlds, 2 epochs of 2.5e7 units, compared with the reference.
+Runtime: .NET 10.0.7; OS: Microsoft Windows 10.0.19045; arch: X64; cores: 8
+Reference: <local path>
+Long-run exit code 0. Files identical after normalisation: 22 of 22; different: 0; missing: 0.
+RESULT: PASS. This machine reproduces the 1N-L reference worlds.
+Started 2026-11-28 07:11 UTC. Run at 2026-11-28 07:12 UTC

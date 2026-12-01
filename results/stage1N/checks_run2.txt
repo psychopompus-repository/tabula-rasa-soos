@@ -1,0 +1,10 @@
+World OS stage 1N checks (design v0.2 section 6).
+  N-S2 layer off: stage 1 S1-S3 pass and S2 fingerprints equal the recorded 92B17F0AB83F3E6D and 615CC29412D8C8D5 PASS
+  Determinism, layer on (arm N-B, seed 3, 3e6 units, run twice): fingerprints C8CCA97C7DD8C631 / C8CCA97C7DD8C631, births 7012 / 7012 PASS
+  N-S4 clone (mu 0, L fixed, 6.0E+006 units, 10374 rounds): second-half occupancy 0.3933 (0.40 +/- 20 %), mean lifespan 235.4 rounds over 14463 deaths (200 +/- 20 %) PASS
+      deaths: exhaustion 27470, errors 0, reaper 205; ledger max |residual| 0; min store 0
+  N-S5 relaxation: cohort 595, all dissolved: True, bound violations 0; tau_relax 0.09 rounds (for the record: tau_persist 236.0, M = 7.920) PASS
+  N-S1/N-S3 in the clone run and its relaxation: ledger max |residual| 0, min store 0 PASS
+Totals: 5 pass, 0 fail.
+
+Run at 2026-11-28 05:05 UTC; source SHA-256 F3B042F30CCB0C2B60098D90C1A5B87DA993710C52D80F4526BD739C8A2B28DE

@@ -1,0 +1,129 @@
+G2 diagnosis (not scoring): SUM-FB+, seeds 0-9, 5000 steps, rerun deterministically
+  seed 0
+    end check: DIFFERS from the scored run (pairs_bound 2/6, pair_dist 0.775031/0.953481, pair_L 177.047974/410.390323, meanS_pair 1.9691/2.4217)
+    tree at the end (top level): o0  s0  o4  o1  s1  A0  A1  B0  B1  B2  C3  C2  C1  C0  o2  s2  s7  s4  o7  o6  s6  N28{s3,o3}  N29{o5,s5}  B3  A2  A3
+    pair | end: sib/split, bound, dist, d*(tanh S), S, L | first split at, dist then, co-active sibling steps before, by | splits/rejoins | mean dist sib/split (steps) | every 5000 steps
+    0 | sib, unbound, 1.694, 0.449, 2.25, 0 | never, NaN, 126, - | 0/0 | 1.705/- (5000/0) | 5k:sib 1.69/t0.98
+    1 | sib, unbound, 0.468, 0.452, 2.04, 144 | never, NaN, 521, - | 0/0 | 0.611/- (4800/0) | 5k:sib 0.47/t0.97
+    2 | sib, unbound, 1.673, 0.453, 2.00, 3 | never, NaN, 252, - | 0/0 | 1.687/- (4300/0) | 5k:sib 1.67/t0.96
+    3 | sib, bound, 0.469, 0.466, 1.62, 550 | never, NaN, 659, - | 0/0 | 0.782/- (4850/0) | 5k:sib 0.47/t0.93
+    4 | sib, unbound, 0.469, 0.466, 1.61, 30 | never, NaN, 505, - | 0/0 | 0.920/- (3950/0) | 5k:sib 0.47/t0.92
+    5 | sib, bound, 0.462, 0.455, 1.92, 392 | never, NaN, 542, - | 0/0 | 0.654/- (4600/0) | 5k:sib 0.46/t0.96
+    6 | sib, unbound, 0.512, 0.447, 2.37, 16 | never, NaN, 346, - | 0/0 | 0.977/- (3550/0) | 5k:sib 0.51/t0.98
+    7 | sib, unbound, 0.453, 0.454, 1.94, 282 | never, NaN, 427, - | 0/0 | 0.757/- (3800/0) | 5k:sib 0.45/t0.96
+  seed 1
+    end check: DIFFERS from the scored run (pairs_bound 1/5, pair_dist 0.941678/1.008915, pair_L 88.562036/609.523709, meanS_pair 1.9468/2.2508)
+    tree at the end (top level): o0  s1  o3  s3  C2  C0  C3  A0  A1  A2  A3  B2  B1  o7  s7  o5  s5  s0  o1  o2  s6  s2  o6  B3  B0  N30{o4,s4}  C1
+    pair | end: sib/split, bound, dist, d*(tanh S), S, L | first split at, dist then, co-active sibling steps before, by | splits/rejoins | mean dist sib/split (steps) | every 5000 steps
+    0 | sib, unbound, 1.389, 0.450, 2.16, 0 | never, NaN, 189, - | 0/0 | 1.478/- (3850/0) | 5k:sib 1.39/t0.97
+    1 | sib, unbound, 0.468, 0.456, 1.88, 3 | never, NaN, 467, - | 0/0 | 0.573/- (3750/0) | 5k:sib 0.47/t0.95
+    2 | sib, unbound, 1.715, 0.453, 1.99, 0 | never, NaN, 315, - | 0/0 | 1.674/- (3250/0) | 5k:sib 1.72/t0.96
+    3 | sib, unbound, 0.603, 0.450, 2.13, 4 | never, NaN, 629, - | 0/0 | 0.619/- (4950/0) | 5k:sib 0.60/t0.97
+    4 | sib, bound, 0.495, 0.485, 1.32, 610 | never, NaN, 704, - | 0/0 | 0.673/- (4150/0) | 5k:sib 0.49/t0.87
+    5 | sib, unbound, 0.472, 0.453, 2.02, 8 | never, NaN, 359, - | 0/0 | 0.933/- (4100/0) | 5k:sib 0.47/t0.97
+    6 | sib, unbound, 0.530, 0.459, 1.79, 80 | never, NaN, 208, - | 0/0 | 0.696/- (2850/0) | 5k:sib 0.53/t0.95
+    7 | sib, unbound, 1.862, 0.448, 2.28, 3 | never, NaN, 315, - | 0/0 | 1.869/- (4450/0) | 5k:sib 1.86/t0.98
+  seed 2
+    end check: DIFFERS from the scored run (pairs_bound 0/2, pair_dist 1.002285/1.203612, pair_L 25.741079/233.976115, meanS_pair 1.8145/2.2872)
+    tree at the end (top level): o0  s0  B0  B1  B2  B3  A1  A3  A0  C2  C1  o2  s2  o1  s5  o7  s7  o4  s3  o6  s6  s1  C3  o5  A2  N29{s4,o3}  C0
+    pair | end: sib/split, bound, dist, d*(tanh S), S, L | first split at, dist then, co-active sibling steps before, by | splits/rejoins | mean dist sib/split (steps) | every 5000 steps
+    0 | sib, unbound, 0.605, 0.449, 2.25, 56 | never, NaN, 258, - | 0/0 | 1.076/- (5000/0) | 5k:sib 0.60/t0.98
+    1 | sib, unbound, 0.470, 0.457, 1.85, 9 | never, NaN, 377, - | 0/0 | 0.608/- (3500/0) | 5k:sib 0.47/t0.95
+    2 | sib, unbound, 1.930, 0.468, 1.57, 0 | never, NaN, 504, - | 0/0 | 1.739/- (4600/0) | 5k:sib 1.93/t0.92
+    3 | split, unbound, 0.482, 0.452, 2.04, 27 | 4500, 0.482, 372, o3 in N29{s4,o3}, s3 in top | 1/0 | 0.740/0.482 (3499/501) | 5k:split 0.48/t0.97
+    4 | split, unbound, 1.640, 0.469, 1.55, 1 | 4500, 1.630, 189, o4 in top, s4 in N29{s4,o3} | 1/0 | 1.627/1.633 (3649/501) | 5k:split 1.64/t0.91
+    5 | sib, unbound, 0.462, 0.464, 1.67, 52 | never, NaN, 431, - | 0/0 | 0.545/- (3150/0) | 5k:sib 0.46/t0.93
+    6 | sib, unbound, 1.959, 0.454, 1.95, 0 | never, NaN, 315, - | 0/0 | 1.859/- (3750/0) | 5k:sib 1.96/t0.96
+    7 | sib, unbound, 0.470, 0.465, 1.63, 61 | never, NaN, 725, - | 0/0 | 0.753/- (4300/0) | 5k:sib 0.47/t0.93
+  seed 3
+    end check: DIFFERS from the scored run (pairs_bound 0/4, pair_dist 0.894203/0.882046, pair_L 11.493858/21.602750, meanS_pair 1.9677/2.4471)
+    tree at the end (top level): o0  s0  C2  C0  o6  s6  B0  B2  C1  o3  s3  o4  s4  o7  s1  o5  s5  o2  s2  A0  A1  A2  A3  B1  B3  C3  o1  s7
+    pair | end: sib/split, bound, dist, d*(tanh S), S, L | first split at, dist then, co-active sibling steps before, by | splits/rejoins | mean dist sib/split (steps) | every 5000 steps
+    0 | sib, unbound, 0.477, 0.446, 2.45, 40 | never, NaN, 585, - | 0/0 | 0.726/- (5000/0) | 5k:sib 0.48/t0.99
+    1 | sib, unbound, 1.198, 0.493, 1.23, 6 | never, NaN, 190, - | 0/0 | 1.285/- (4100/0) | 5k:sib 1.20/t0.84
+    2 | sib, unbound, 1.603, 0.453, 2.00, 0 | never, NaN, 126, - | 0/0 | 1.614/- (4050/0) | 5k:sib 1.60/t0.96
+    3 | sib, unbound, 1.805, 0.451, 2.12, 0 | never, NaN, 365, - | 0/0 | 1.714/- (4650/0) | 5k:sib 1.81/t0.97
+    4 | sib, unbound, 0.659, 0.452, 2.03, 0 | never, NaN, 307, - | 0/0 | 1.364/- (4600/0) | 5k:sib 0.66/t0.97
+    5 | sib, unbound, 0.460, 0.449, 2.21, 25 | never, NaN, 577, - | 0/0 | 0.760/- (4350/0) | 5k:sib 0.46/t0.98
+    6 | sib, unbound, 0.470, 0.449, 2.21, 6 | never, NaN, 462, - | 0/0 | 0.676/- (4850/0) | 5k:sib 0.47/t0.98
+    7 | sib, unbound, 0.483, 0.472, 1.50, 15 | never, NaN, 466, - | 0/0 | 0.852/- (3649/0) | 5k:sib 0.48/t0.90
+  seed 4
+    end check: DIFFERS from the scored run (pairs_bound 2/7, pair_dist 0.784837/0.799241, pair_L 70.597938/716.456784, meanS_pair 1.9356/2.3461)
+    tree at the end (top level): o0  s0  o7  A2  A3  A0  o4  s4  C3  C1  C0  C2  B3  B0  B2  o1  s3  s5  s1  o5  o3  s7  N29{o6,s6}  N30{s2,o2}  A1  B1
+    pair | end: sib/split, bound, dist, d*(tanh S), S, L | first split at, dist then, co-active sibling steps before, by | splits/rejoins | mean dist sib/split (steps) | every 5000 steps
+    0 | sib, unbound, 0.467, 0.450, 2.14, 7 | never, NaN, 438, - | 0/0 | 0.597/- (5000/0) | 5k:sib 0.47/t0.97
+    1 | sib, unbound, 1.918, 0.450, 2.14, 0 | never, NaN, 252, - | 0/0 | 1.870/- (3300/0) | 5k:sib 1.92/t0.97
+    2 | sib, bound, 0.461, 0.450, 2.13, 192 | never, NaN, 304, - | 0/0 | 0.632/- (3650/0) | 5k:sib 0.46/t0.97
+    3 | sib, unbound, 0.479, 0.467, 1.59, 43 | never, NaN, 429, - | 0/0 | 0.537/- (2750/0) | 5k:sib 0.48/t0.92
+    4 | sib, unbound, 0.474, 0.449, 2.19, 3 | never, NaN, 470, - | 0/0 | 0.769/- (4850/0) | 5k:sib 0.47/t0.98
+    5 | sib, unbound, 1.502, 0.453, 2.00, 0 | never, NaN, 239, - | 0/0 | 1.532/- (3200/0) | 5k:sib 1.50/t0.96
+    6 | sib, bound, 0.461, 0.460, 1.76, 181 | never, NaN, 536, - | 0/0 | 0.622/- (4550/0) | 5k:sib 0.46/t0.94
+    7 | sib, unbound, 0.516, 0.470, 1.54, 139 | never, NaN, 288, - | 0/0 | 0.923/- (4300/0) | 5k:sib 0.52/t0.91
+  seed 5
+    end check: DIFFERS from the scored run (pairs_bound 0/4, pair_dist 0.817436/0.900490, pair_L 92.909077/511.662039, meanS_pair 1.7842/2.3974)
+    tree at the end (top level): o0  s6  B2  B3  B0  B1  s0  o7  s7  o1  s1  A3  o5  o4  s4  C3  C2  C1  o6  s5  o3  s3  o2  s2  A2  A0  A1
+    pair | end: sib/split, bound, dist, d*(tanh S), S, L | first split at, dist then, co-active sibling steps before, by | splits/rejoins | mean dist sib/split (steps) | every 5000 steps
+    0 | sib, unbound, 0.450, 0.451, 2.09, 43 | never, NaN, 696, - | 0/0 | 0.597/- (4800/0) | 5k:sib 0.45/t0.97
+    1 | sib, unbound, 0.489, 0.477, 1.43, 12 | never, NaN, 736, - | 0/0 | 0.634/- (4700/0) | 5k:sib 0.49/t0.89
+    2 | sib, unbound, 0.537, 0.536, 0.91, 319 | never, NaN, 729, - | 0/0 | 0.883/- (4499/0) | 5k:sib 0.54/t0.72
+    3 | sib, unbound, 1.882, 0.451, 2.09, 0 | never, NaN, 378, - | 0/0 | 1.849/- (3300/0) | 5k:sib 1.88/t0.97
+    4 | sib, unbound, 0.493, 0.456, 1.88, 273 | never, NaN, 519, - | 0/0 | 0.614/- (4250/0) | 5k:sib 0.49/t0.95
+    5 | sib, unbound, 1.725, 0.452, 2.03, 0 | never, NaN, 352, - | 0/0 | 1.725/- (3500/0) | 5k:sib 1.72/t0.97
+    6 | sib, unbound, 0.500, 0.456, 1.87, 38 | never, NaN, 453, - | 0/0 | 0.953/- (3600/0) | 5k:sib 0.50/t0.95
+    7 | sib, unbound, 0.465, 0.453, 1.99, 58 | never, NaN, 609, - | 0/0 | 0.810/- (4750/0) | 5k:sib 0.47/t0.96
+  seed 6
+    end check: DIFFERS from the scored run (pairs_bound 0/4, pair_dist 0.841769/0.658395, pair_L 79.387635/185.269461, meanS_pair 1.9574/2.5940)
+    tree at the end (top level): o1  s1  B2  B3  B1  o6  o0  s2  o5  s5  o4  s4  C2  C1  o7  s7  A0  A2  s3  s0  o3  o2  s6  A1  A3  B0  C3
+    pair | end: sib/split, bound, dist, d*(tanh S), S, L | first split at, dist then, co-active sibling steps before, by | splits/rejoins | mean dist sib/split (steps) | every 5000 steps
+    0 | sib, unbound, 0.457, 0.449, 2.23, 236 | never, NaN, 440, - | 0/0 | 0.673/- (3950/0) | 5k:sib 0.46/t0.98
+    1 | sib, unbound, 0.462, 0.450, 2.14, 12 | never, NaN, 466, - | 0/0 | 0.666/- (5000/0) | 5k:sib 0.46/t0.97
+    2 | sib, unbound, 0.457, 0.454, 1.96, 266 | never, NaN, 369, - | 0/0 | 0.784/- (3500/0) | 5k:sib 0.46/t0.96
+    3 | sib, unbound, 1.112, 0.450, 2.14, 108 | never, NaN, 303, - | 0/0 | 1.372/- (3650/0) | 5k:sib 1.11/t0.97
+    4 | sib, unbound, 1.927, 0.457, 1.85, 1 | never, NaN, 378, - | 0/0 | 1.831/- (4500/0) | 5k:sib 1.93/t0.95
+    5 | sib, unbound, 0.469, 0.457, 1.86, 7 | never, NaN, 885, - | 0/0 | 0.581/- (4550/0) | 5k:sib 0.47/t0.95
+    6 | sib, unbound, 0.509, 0.454, 1.95, 5 | never, NaN, 519, - | 0/0 | 0.615/- (2500/0) | 5k:sib 0.51/t0.96
+    7 | sib, unbound, 1.342, 0.471, 1.52, 0 | never, NaN, 378, - | 0/0 | 1.493/- (4250/0) | 5k:sib 1.34/t0.91
+  seed 7
+    end check: DIFFERS from the scored run (pairs_bound 2/5, pair_dist 0.646108/0.772258, pair_L 74.990251/414.114386, meanS_pair 1.7693/2.1259)
+    tree at the end (top level): o0  s0  o5  s5  C2  C0  C1  o4  s2  o2  B3  B0  B1  B2  A0  A1  A3  o6  s6  s4  s7  C3  A2  N32{s3,o3,N30{o1,s1,o7}}
+    pair | end: sib/split, bound, dist, d*(tanh S), S, L | first split at, dist then, co-active sibling steps before, by | splits/rejoins | mean dist sib/split (steps) | every 5000 steps
+    0 | sib, unbound, 0.468, 0.455, 1.92, 3 | never, NaN, 597, - | 0/0 | 0.572/- (4900/0) | 5k:sib 0.47/t0.96
+    1 | sib, bound, 0.479, 0.470, 1.54, 75 | never, NaN, 512, - | 0/0 | 0.641/- (5000/0) | 5k:sib 0.48/t0.91
+    2 | sib, unbound, 0.475, 0.447, 2.33, 392 | never, NaN, 472, - | 0/0 | 0.655/- (4650/0) | 5k:sib 0.48/t0.98
+    3 | sib, bound, 0.481, 0.467, 1.60, 97 | never, NaN, 396, - | 0/0 | 1.144/- (4500/0) | 5k:sib 0.48/t0.92
+    4 | sib, unbound, 0.486, 0.469, 1.56, 13 | never, NaN, 541, - | 0/0 | 0.520/- (3550/0) | 5k:sib 0.49/t0.92
+    5 | sib, unbound, 1.790, 0.455, 1.91, 0 | never, NaN, 441, - | 0/0 | 1.675/- (4850/0) | 5k:sib 1.79/t0.96
+    6 | sib, unbound, 0.473, 0.455, 1.93, 14 | never, NaN, 290, - | 0/0 | 1.050/- (3900/0) | 5k:sib 0.47/t0.96
+    7 | split, unbound, 0.517, 0.482, 1.35, 6 | 4500, 0.511, 665, o7 in N30{o1,s1,o7}, s7 in top | 1/0 | 0.684/0.511 (2999/501) | 5k:split 0.52/t0.88
+  seed 8
+    end check: DIFFERS from the scored run (pairs_bound 0/4, pair_dist 0.758759/0.687779, pair_L 54.765733/334.220517, meanS_pair 1.8598/2.3426)
+    tree at the end (top level): o2  s2  C2  C0  o6  s6  A0  A1  A2  A3  o5  s5  C1  B2  s7  o3  s3  s4  o4  C3  B0  B1  B3  o1  o0  s0  o7  s1
+    pair | end: sib/split, bound, dist, d*(tanh S), S, L | first split at, dist then, co-active sibling steps before, by | splits/rejoins | mean dist sib/split (steps) | every 5000 steps
+    0 | sib, unbound, 1.739, 0.459, 1.80, 0 | never, NaN, 315, - | 0/0 | 1.573/- (4449/0) | 5k:sib 1.74/t0.95
+    1 | sib, unbound, 0.538, 0.481, 1.37, 31 | never, NaN, 366, - | 0/0 | 1.391/- (3699/0) | 5k:sib 0.54/t0.88
+    2 | sib, unbound, 0.466, 0.449, 2.25, 5 | never, NaN, 220, - | 0/0 | 0.765/- (4950/0) | 5k:sib 0.47/t0.98
+    3 | sib, unbound, 1.420, 0.449, 2.25, 0 | never, NaN, 252, - | 0/0 | 1.492/- (4250/0) | 5k:sib 1.42/t0.98
+    4 | sib, unbound, 0.489, 0.464, 1.66, 10 | never, NaN, 703, - | 0/0 | 1.220/- (3850/0) | 5k:sib 0.49/t0.93
+    5 | sib, unbound, 0.468, 0.450, 2.13, 49 | never, NaN, 279, - | 0/0 | 1.203/- (4650/0) | 5k:sib 0.47/t0.97
+    6 | sib, unbound, 0.460, 0.454, 1.97, 8 | never, NaN, 602, - | 0/0 | 0.610/- (4800/0) | 5k:sib 0.46/t0.96
+    7 | sib, unbound, 0.490, 0.476, 1.44, 334 | never, NaN, 572, - | 0/0 | 0.938/- (4150/0) | 5k:sib 0.49/t0.89
+  seed 9
+    end check: DIFFERS from the scored run (pairs_bound 1/5, pair_dist 1.006341/1.229834, pair_L 131.514057/299.724173, meanS_pair 1.9027/2.4439)
+    tree at the end (top level): o0  o6  s6  B2  B3  B1  o2  s2  A0  A1  A2  A3  o4  s4  N19{o3,s3}  o7  s7  s5  o5  C2  C3  C1  o1  s0  B0  s1  C0
+    pair | end: sib/split, bound, dist, d*(tanh S), S, L | first split at, dist then, co-active sibling steps before, by | splits/rejoins | mean dist sib/split (steps) | every 5000 steps
+    0 | sib, unbound, 0.486, 0.468, 1.59, 231 | never, NaN, 445, - | 0/0 | 0.789/- (4750/0) | 5k:sib 0.49/t0.92
+    1 | sib, unbound, 0.507, 0.458, 1.83, 259 | never, NaN, 534, - | 0/0 | 0.601/- (3349/0) | 5k:sib 0.51/t0.95
+    2 | sib, unbound, 1.986, 0.463, 1.70, 7 | never, NaN, 268, - | 0/0 | 1.606/- (4750/0) | 5k:sib 1.99/t0.93
+    3 | sib, bound, 0.464, 0.456, 1.89, 397 | never, NaN, 470, - | 0/0 | 0.624/- (4800/0) | 5k:sib 0.46/t0.96
+    4 | sib, unbound, 1.768, 0.449, 2.20, 0 | never, NaN, 315, - | 0/0 | 1.846/- (4550/0) | 5k:sib 1.77/t0.98
+    5 | sib, unbound, 0.463, 0.450, 2.14, 34 | never, NaN, 288, - | 0/0 | 0.763/- (4100/0) | 5k:sib 0.46/t0.97
+    6 | sib, unbound, 0.453, 0.450, 2.14, 125 | never, NaN, 424, - | 0/0 | 0.955/- (4900/0) | 5k:sib 0.45/t0.97
+    7 | sib, unbound, 1.923, 0.461, 1.74, 0 | never, NaN, 428, - | 0/0 | 1.780/- (4450/0) | 5k:sib 1.92/t0.94
+Pooled over the 8 pairs x 10 seeds:
+  siblings at the end: 77 pairs, mean distance 0.846, mean (distance - d*) 0.387
+  split, but share an ancestor (counted bound): 0 pairs, mean distance -, mean (distance - d*) -
+  split, no common ancestor (unbound): 3 pairs, mean distance 0.879, mean (distance - d*) 0.412
+  pairs ever split: 3 of 80; first split by step 5000: 3, 5001-20000: 0, later: 0; median first split: 4500
+  reruns identical to the scored runs (pairs_bound, pair_dist, pair_L, meanS_pair): 0 of 10
+
+Run at 2026-11-26 20:59 UTC, 44 s

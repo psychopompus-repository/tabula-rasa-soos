@@ -1,0 +1,11 @@
+2026-11-28 07:04:09 UTC started: 7 worlds, epoch length 10000000 units, 7 threads; random layout _impl:System.Random+CompatSeedImpl{_prng{_inext:Int32,_inextp:Int32,_seedArray:Int32[]}}
+2026-11-28 07:04:13 UTC epoch 1 done in 4 s; L-NA-s0 N 611 len 39.3 M 10.93; L-NA-s1 N 580 len 39.5 M Infinity; L-NA-s2 N 508 len 39.3 M 11.38; L-NA3-s0 N 827 len 22.9 M 7.95; L-NA3-s1 N 745 len 30.9 M 10.89; L-null-s0 N 650 len 40.0 M Infinity; L-null-s1 N 597 len 40.0 M Infinity;
+2026-11-28 07:04:13 UTC PAUSED: T1 integrity: the checkpoint of epoch 1 did not read back from disk (kept as checkpoint.bad-E1.bin; the run will resume from the epoch before)
+2026-11-28 07:04:13 UTC PAUSED and not reviewed: write REVIEWED.txt (resume, resume with a change, or end) before starting again. Not started.
+2026-11-28 07:04:14 UTC review found; PAUSED.txt and REVIEWED.txt kept as paused_20261128-070414.txt and reviewed_20261128-070414.txt; T3 counters reset
+2026-11-28 07:04:14 UTC resumed from checkpoint.bin at epoch 0; output files cut back to that checkpoint
+2026-11-28 07:04:17 UTC epoch 1 done in 4 s; L-NA-s0 N 611 len 39.3 M 10.93; L-NA-s1 N 580 len 39.5 M Infinity; L-NA-s2 N 508 len 39.3 M 11.38; L-NA3-s0 N 827 len 22.9 M 7.95; L-NA3-s1 N 745 len 30.9 M 10.89; L-null-s0 N 650 len 40.0 M Infinity; L-null-s1 N 597 len 40.0 M Infinity;
+2026-11-28 07:04:21 UTC epoch 2 done in 3 s; L-NA-s0 N 582 len 39.6 M Infinity; L-NA-s1 N 531 len 38.3 M 10.14; L-NA-s2 N 606 len 39.8 M Infinity; L-NA3-s0 N 1098 len 23.0 M 7.47; L-NA3-s1 N 740 len 30.9 M 9.11; L-null-s0 N 628 len 40.0 M Infinity; L-null-s1 N 643 len 40.0 M Infinity;
+2026-11-28 07:04:21 UTC horizon E2 reached; checkpoint archived
+2026-11-28 07:04:24 UTC epoch 3 done in 3 s; L-NA-s0 N 585 len 39.8 M 12.13; L-NA-s1 N 592 len 37.7 M 11.47; L-NA-s2 N 553 len 39.7 M Infinity; L-NA3-s0 N 1245 len 23.0 M 10.04; L-NA3-s1 N 817 len 30.0 M 8.92; L-null-s0 N 457 len 40.0 M Infinity; L-null-s1 N 574 len 40.0 M Infinity;
+2026-11-28 07:04:24 UTC reached 3 epochs; stopped (test runs only; the registered run has no end)

@@ -1,0 +1,23 @@
+World OS stage 2a checks, design v0.6 section 4 (T1a, T1b, T2, T3, T4a-d, T5, T6, T7, T8; T2- descriptive).
+  T4a relabelled copy: min d = 0.00E+000 at map 2031 (known map 2031) PASS
+  T4b unrelated random matrix: min d over all 24 maps = 0.1205 (> 0) PASS
+  T4c symmetric ring against itself: 8 maps give d = 0, of which 8 dihedral (expect 8 and 8) PASS
+  T4d tie rule: ring vs ring 8 minimizers (8 dihedral) -> success; uniform vs uniform 24 minimizers (8 dihedral) -> failure (expect success 8/8, failure 24/8) PASS
+  T6 detail: t=0.98 start 0.50d*: 0.4479 (d* 0.4479) t=0.98 start 1.50d*: 0.4479 (d* 0.4479) t=0.94 start 0.50d*: 0.4608 (d* 0.4608) t=0.94 start 1.50d*: 0.4608 (d* 0.4608) t=0.80 start 0.50d*: 0.5076 (d* 0.5076) t=0.80 start 1.50d*: 0.5076 (d* 0.5076) t=0.50 start 0.50d*: 0.6244 (d* 0.6244) t=0.50 start 1.50d*: 0.6244 (d* 0.6244) t=-0.50 from 0.30: 2.2081, only grows: True
+  T6 two-body equilibrium within 1 % of d*(t) from both sides, and t < 0 only grows PASS
+  T7 detail (alignment, dihedral/minimizers, ring distances): 0:ok(2/2, nbr 0.58 opp 0.82) 1:ok(1/1, nbr 0.58 opp 0.82) 2:ok(1/1, nbr 0.58 opp 0.82) 3:ok(1/1, nbr 0.58 opp 0.82) 4:ok(1/1, nbr 0.58 opp 0.82) 5:ok(2/2, nbr 0.58 opp 0.82) 6:ok(1/1, nbr 0.58 opp 0.82) 7:ok(1/1, nbr 0.58 opp 0.82) 8:ok(2/2, nbr 0.58 opp 0.82) 9:ok(1/1, nbr 0.58 opp 0.82)
+  T7 an isolated ring holds its shape: alignment succeeds in 10/10 (needs >= 9) PASS
+  T3 determinism, SUM-FB+, seed 3, 5000 steps, twice: 126B0A55C10733F0 / 126B0A55C10733F0 PASS
+  T2 SUM-FB+, frozen focus, fixed scene: mean E over steps 150-200 = 3.707E-004, before freezing 3.918E-001 (needs < 10 %: 0.09 %) PASS
+  T2- and the other arms (descriptive, not gating): CTRL: 53.53 % (2.08E-003 -> 1.12E-003) SUMminus: 0.00 % (4.05E-001 -> 3.23E-008) MAX: 0.09 % (4.04E-001 -> 3.67E-004)
+  T1a detail (CTRL clusters at 0.3): 100:1(v0.3 1) 101:1(v0.3 1) 102:1(v0.3 1) 103:1(v0.3 1) 104:1(v0.3 1) 105:1(v0.3 1) 106:1(v0.3 1) 107:1(v0.3 1) 108:2(v0.3 2) 109:1(v0.3 1)
+  T1b detail (SUM-FB+, clusters at 0.6): 100:17 clusters/28 concepts 101:14 clusters/28 concepts 102:17 clusters/28 concepts 103:15 clusters/28 concepts 104:18 clusters/28 concepts 105:16 clusters/28 concepts 106:19 clusters/28 concepts 107:17 clusters/28 concepts 108:17 clusters/28 concepts 109:20 clusters/28 concepts
+  T5 detail (SUM-FB+): 100:pairs+8/8 obj-28/28 101:pairs+8/8 obj-28/28 102:pairs+8/8 obj-28/28 103:pairs+8/8 obj-28/28 104:pairs+8/8 obj-28/28 105:pairs+8/8 obj-28/28 106:pairs+8/8 obj-28/28 107:pairs+8/8 obj-28/28 108:pairs+8/8 obj-28/28 109:pairs+8/8 obj-28/28
+  T8 detail (SUM-FB+): 100:chains 0, nodes 11, depth 4 101:chains 0, nodes 10, depth 3 102:chains 0, nodes 16, depth 6 103:chains 0, nodes 17, depth 7 104:chains 0, nodes 14, depth 4 105:chains 0, nodes 17, depth 5 106:chains 0, nodes 15, depth 7 107:chains 0, nodes 15, depth 7 108:chains 0, nodes 15, depth 3 109:chains 0, nodes 15, depth 6
+  T1a CTRL reproduces v0.3's T1 cluster counts seed by seed in 10/10 (needs 10) PASS
+  T1b SUM-FB+: >= 4 clusters at 0.6 with >= 20 of 28 pattern concepts in 10/10 (needs >= 9) PASS
+  T5 S(o_k,s_k) > 0 for >= 7 of 8 pairs and S < 0 for >= 90 % of the 28 object pairs in 10/10 (needs >= 9) PASS
+  T8 no node whose single member is a node in 10/10 (needs 10) PASS
+Totals: 12 pass, 0 fail.
+
+Run at 2026-11-26 18:36 UTC, 1571 s

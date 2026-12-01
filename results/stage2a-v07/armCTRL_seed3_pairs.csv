@@ -1,0 +1,10 @@
+pair,start_t,start_dist,end_dist,sib,bound,S,L,edge_frac
+0,1,NaN,NaN,-,-,NaN,NaN,NaN
+1,601,0.9376,0.0001,1,0,0.8967,185.0,NaN
+2,951,NaN,NaN,-,-,NaN,NaN,NaN
+3,351,NaN,NaN,-,-,NaN,NaN,NaN
+4,401,NaN,NaN,-,-,NaN,NaN,NaN
+5,651,1.3388,0.0000,1,0,0.6078,295.0,NaN
+6,151,1.2719,0.0000,1,0,1.3291,1247.0,NaN
+7,451,NaN,NaN,-,-,NaN,NaN,NaN
+tree (top level): s2  o6  o1  B2  B3  B0  B1  C2  C1  C3  C0  s6  A3  A0  A1  A2  o5  s5  s1  o4

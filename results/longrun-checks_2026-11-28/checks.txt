@@ -1,0 +1,46 @@
+World OS 1N-L checks (design NESS-longrun_design_v0.1 section 6), started 2026-11-28 07:00 UTC
+Sources: WorldOS1N.cs SHA-256 FD0A1A90D6F728346208BB7E34DD637EE9B3D7B6764993E89FA53D314EE5462A, WorldOS1NLong.cs SHA-256 FCCC9EF3564188D50F31F9F7624738F9154CA622EC805C6F86D9BD38E14E2668
+Payload built (first build: the 1N-L reference is not in it yet).
+Runtime A: .NET Framework 4.0.30319.42000 (PowerShell Add-Type); random layout SeedArray:Int32[],inext:Int32,inextp:Int32
+C5, stage 1N unchanged (the 1N checks on the edited source, against results\stage1N\checks_run2.txt):
+  C5: identical text to the 05:05 UTC run: True -> PASS
+C1 under .NET Framework (checkpoint at T = 3e7, restore, run on to 2T, against straight to 2T):
+  C1-Framework: C1 arm 0 S2 seed 0 mu 0.002: T = 30000000, state 1657552 bytes, read-back identical True; straight 309892D98CAEC071 (round 91699, births 214608) vs restored 309892D98CAEC071 (round 91699, births 214608): PASS -> PASS
+  C1-Framework: C1 arm 0 S3 seed 1 mu 0.002: T = 30000000, state 2216155 bytes, read-back identical True; straight ACB7095116BC2A06 (round 92833, births 302846) vs restored ACB7095116BC2A06 (round 92833, births 302846): PASS -> PASS
+  C1-Framework: C1 arm 0 S2 seed 1 mu 0: T = 30000000, state 2028541 bytes, read-back identical True; straight BDCDC8AF460FE091 (round 94944, births 197553) vs restored BDCDC8AF460FE091 (round 94944, births 197553): PASS -> PASS
+  C1-Framework: C1 arm 1 S2 seed 3 mu 0.002: T = 30000000, state 1180520 bytes, read-back identical True; straight 6444DC7CC276DEF0 (round 80265, births 118145) vs restored 6444DC7CC276DEF0 (round 80265, births 118145): PASS -> PASS
+  C1-Framework: C1 arm 2 S2 seed 4 mu 0.002: T = 30000000, state 1404697 bytes, read-back identical True; straight 7F219E0BA7105702 (round 83504, births 150585) vs restored 7F219E0BA7105702 (round 83504, births 150585): PASS -> PASS
+Cross-runtime, part 1: the self-test configuration (7 worlds, 2 epochs of 2.5e7) under .NET Framework:
+  .NET Framework long run exit code 0
+Runtime B: Runtime: .NET 10.0.7; OS: Microsoft Windows 10.0.19045; arch: X64; cores: 8
+C1 under .NET 10:
+  C1-NET10: C1 arm 0 S2 seed 0 mu 0.002: T = 30000000, state 1657642 bytes, read-back identical True; straight 309892D98CAEC071 (round 91699, births 214608) vs restored 309892D98CAEC071 (round 91699, births 214608): PASS -> PASS
+  C1-NET10: C1 arm 0 S3 seed 1 mu 0.002: T = 30000000, state 2216245 bytes, read-back identical True; straight ACB7095116BC2A06 (round 92833, births 302846) vs restored ACB7095116BC2A06 (round 92833, births 302846): PASS -> PASS
+  C1-NET10: C1 arm 0 S2 seed 1 mu 0: T = 30000000, state 2028631 bytes, read-back identical True; straight BDCDC8AF460FE091 (round 94944, births 197553) vs restored BDCDC8AF460FE091 (round 94944, births 197553): PASS -> PASS
+  C1-NET10: C1 arm 1 S2 seed 3 mu 0.002: T = 30000000, state 1180610 bytes, read-back identical True; straight 6444DC7CC276DEF0 (round 80265, births 118145) vs restored 6444DC7CC276DEF0 (round 80265, births 118145): PASS -> PASS
+  C1-NET10: C1 arm 2 S2 seed 4 mu 0.002: T = 30000000, state 1404787 bytes, read-back identical True; straight 7F219E0BA7105702 (round 83504, births 150585) vs restored 7F219E0BA7105702 (round 83504, births 150585): PASS -> PASS
+  Random layout: _impl:System.Random+CompatSeedImpl{_prng{_inext:Int32,_inextp:Int32,_seedArray:Int32[]}}
+1N-L self-test reference made under .NET 10 (longtest 2 x 2.5e7, exit 0): <local path>
+  Cross-runtime (.NET Framework vs .NET 10, all 22 files): 20 of 22 identical different L-null-s0_samples.csv; different L-null-s0_energy.csv -> FAIL
+  selftest1n against the reference, new process (.NET 10): Long-run exit code 0. Files identical after normalisation: 22 of 22; different: 0; missing: 0. RESULT: PASS. This machine reproduces the 1N-L reference worlds. -> PASS
+C3, the automatic pause (negative controls, test command only):
+  C3 T1 (checkpoint byte flipped after epoch 1): exit 10, PAUSED.txt names T1: True, bad checkpoint kept: True -> PASS
+  C3 refusal (restart without REVIEWED.txt): exit 10, refused: True -> PASS
+  C3 resume after review (from the previous checkpoint) equals an uninterrupted run: exit 0, 22 of 22 files identical , paused/reviewed notes kept: 1/1 -> PASS
+  C3 T2 (disk threshold set above any disk): exit 10, PAUSED.txt names T2: True -> PASS
+  C3 T3 (thresholds 0, 2 epochs in a row): exit 10, PAUSED.txt names T3: True, paused after epoch 2 -> PASS
+C4, crash and resume (kill the process mid-epoch, start it again):
+  C4: killed mid-run: True after 2 epochs; resumed: True at epoch 2; exit 0; 22 of 22 files identical to the uninterrupted run  -> PASS
+C2, regression: the first epoch (888 890 497 units, .NET 10) against the scored stage 1N files (.NET Framework), rows with clock < 888 890 497:
+  one epoch of 7 worlds: exit 0, 5.8 min
+  C2 L-NA-s0 vs N-A_seed0: samples 88/88 rows identical, energy 88/88 rows identical, switches 173/173 rows identical -> PASS
+  C2 L-NA-s1 vs N-A_seed1: samples 88/88 rows identical, energy 88/88 rows identical, switches 159/159 rows identical -> PASS
+  C2 L-NA-s2 vs N-A_seed2: samples 88/88 rows identical, energy 88/88 rows identical, switches 173/173 rows identical -> PASS
+  C2 L-NA3-s0 vs N-A3_seed0: samples 88/88 rows identical, energy 88/88 rows identical, switches 144/144 rows identical -> PASS
+  C2 L-NA3-s1 vs N-A3_seed1: samples 88/88 rows identical, energy 88/88 rows identical, switches 165/165 rows identical -> PASS
+  C2 L-null-s0 vs N-A_null-mu0_seed0: samples 88/88 rows DIFFERENT, energy 88/88 rows DIFFERENT, switches 162/162 rows identical -> FAIL
+Payload rebuilt with the 1N-L reference: yes
+  Payload selftest1n (its packaged reference): RESULT: PASS. This machine reproduces the 1N-L reference worlds. -> PASS
+  Payload stage 1 selftest (90 files, unchanged WorldOS.cs): Files identical after normalisation: 90 of 90; different: 0; missing: 0. RESULT: PASS. This machine reproduces the Windows worlds; its runs can be compared with runs made there. -> PASS
+  Payload checks1n (.NET 10): Totals: 5 pass, 0 fail. -> PASS
+Totals: 26 pass, 2 fail. Finished 2026-11-28 07:12 UTC

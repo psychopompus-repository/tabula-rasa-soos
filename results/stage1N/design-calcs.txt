@@ -1,0 +1,20 @@
+NESS stage 1N design calculations (v0.2), run 2026-11-28 04:56 UTC
+Constants: M = 65536 cells, Q = 100 quanta per time unit, u0 = 5, target lifespan 200 rounds, A = 46.784 rounds per quantum, J_in = 243139 quanta per round
+Replication cost per cell: L 427.5, H 845 quanta
+
+case | cbar_eff | a* (quanta/cell/round) | lifespan (rounds) | C* (cells) | occupancy | organisms at L=40 | young replication period (rounds)
+A, context L | 427.5 | 9.275 | 200 | 26214 | 0.4 | 655 | 100
+A, context H | 845 | 11.01 | 281.2 | 22083 | 0.337 | 552 | 140.6
+B, context L, parent lived both | 1700 | 13.525 | 398.8 | 17977 | 0.274 | 449 | 199.4
+B, context H, parent lived both | 2117.5 | 14.514 | 445.1 | 16752 | 0.256 | 419 | 222.6
+
+Budget, arm A in L: upkeep 187106 quanta/round (77 % of influx), spending 56033 quanta/round = 560.3 time units/round
+  The time slice is 20 units per organism per round; income per young organism at L=40 is 371 quanta = 3.7 units, so the organism is energy-limited (well under 20).
+  Energy-limited for lengths up to L = 468 cells (above that the time slice binds, and length-neutrality ends).
+
+World clock: stage 1 ran about 1475 organisms; 1N about 655 (ratio 0.444).
+  To keep stage 1's ~50 generations per dwell and ~8000 generations per run, scale tau and the run length by the ratio:
+  tau = 5555566 units, run length = 888890497 units.
+
+Ancestor starting store: 1.2 x one replication in H = 40560 quanta.
+Relaxation check N-S5: with the source cut, an organism of length L with store s dissolves within s/(u0 L) rounds, at most; aging only shortens it.

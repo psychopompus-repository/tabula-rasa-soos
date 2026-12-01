@@ -1,0 +1,2 @@
+arm,seed,pairs_bound,top_nodes,meanE,cand_created,cand_deleted,nodes_made,live_concepts,live_nodes,dAB,gAB,gAB_dihedral,dAC,clusters06,pattern_concepts,pairsS_pos,objS_neg,obj_pairs,meanS_pair,meanS_obj,nmin_AB,ndih_AB,align_AB,max_depth,pair_dist,pair_L,A_nbr,A_opp,B_nbr,B_opp
+SUM,4,7,6,0.758865,33,5,15,43,15,0.040715,0321,1,0.022217,14,28,8,28,28,2.3461,-2.5167,1,1,1,4,0.799241,716.456784,0.513874,0.632577,0.607817,0.757848

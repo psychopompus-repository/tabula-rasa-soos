@@ -1,0 +1,4 @@
+2026-11-28 07:02:14 UTC started: 7 worlds, epoch length 25000000 units, 7 threads; random layout SeedArray:Int32[],inext:Int32,inextp:Int32
+2026-11-28 07:02:23 UTC epoch 1 done in 9 s; L-NA-s0 N 512 len 39.7 M Infinity; L-NA-s1 N 530 len 38.7 M 12.06; L-NA-s2 N 585 len 39.4 M 11.98; L-NA3-s0 N 1184 len 23.0 M 8.36; L-NA3-s1 N 808 len 30.0 M 8.88; L-null-s0 N 442 len 40.0 M Infinity; L-null-s1 N 646 len 40.0 M Infinity;
+2026-11-28 07:02:34 UTC epoch 2 done in 10 s; L-NA-s0 N 679 len 39.7 M 11.92; L-NA-s1 N 584 len 38.3 M Infinity; L-NA-s2 N 700 len 38.8 M Infinity; L-NA3-s0 N 1234 len 23.0 M 10.10; L-NA3-s1 N 1009 len 26.5 M 8.58; L-null-s0 N 587 len 40.0 M Infinity; L-null-s1 N 603 len 40.0 M Infinity;
+2026-11-28 07:02:34 UTC reached 2 epochs; stopped (test runs only; the registered run has no end)

@@ -1,0 +1,11 @@
+Smoke (code test, not a check): v0.3 fingerprint A272D08720648BF1, v0.8 CTRL on v0.3 streams A272D08720648BF1 -> identical
+  CTRL-FB+ v0.7 1A8D8CA8C1ADA94E, v0.8 1A8D8CA8C1ADA94E -> identical (expected)
+  SUM-FB+ v0.7 41C11652F56382FE, v0.8 FBC29ECF7639767D -> different (expected)
+  SUM-FB- v0.7 2C05F0CBBA8627A1, v0.8 9FC55F04EA56831E -> different (expected)
+  the law's isolated motion (PairCoef at 18 points, DStar at 4) v0.7 vs v0.8 -> identical (expected)
+  constants: sigma 1, r0 0.3511, d*(0.98) 0.4479
+  arm CTRL: 2000 steps in 18 s, concepts 28, families found/held back/tested/made 4/0/3/0
+  arm SUM: 2000 steps in 6 s, concepts 30, families found/held back/tested/made 10/6/2/2
+  arm SUMminus: 2000 steps in 6 s, concepts 30, families found/held back/tested/made 10/6/2/2
+  arm MAX: 2000 steps in 6 s, concepts 30, families found/held back/tested/made 5/2/2/2
+Run at 2026-11-27 03:55 UTC, 202 s

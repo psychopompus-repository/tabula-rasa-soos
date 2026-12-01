@@ -1,0 +1,3 @@
+clock,births,N,mem_fill,mean_len,b_frac,median_tL,median_tH,nonviable_frac,median_d_anc,mean_C_anc,median_edit_anc,phys_complexity,mode_len,gate_tests,gate_reject_frac,sandbox_share,gate_exec_share,ctx
+10000016,14594,1025,0.9250,37.31,0.05237,171.5,328.5,0.00000,0.00000,0.99369,2.5,38.954,40,15358,0.04975,0.41198,0.8300,H
+20000003,35331,1091,0.9313,33.66,0.09730,152,293,0.00000,0.00000,0.99788,8,32.705,34,21599,0.03991,0.41707,0.6500,L

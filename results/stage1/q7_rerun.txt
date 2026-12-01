@@ -1,0 +1,14 @@
+Rerun identity check: 20/20 files byte-identical to the sealed runs
+Q7: organisms born faster than the ancestor in both contexts appear in 10/10 A runs (needs >= 1) PASS
+
+arm,seed,born_faster_in_both,first_clock,first_tL/tH,first_code
+A,0,16113911,80222,171/334,1 1 1 0 findb 0 0 0 1 movBA findf 0 0 1 findf sub alloc 1 0 1 0 copy dec ifnz jmpb 0 1 0 1 gate divide jmpb 0 0 0 1 1 1 0 0
+A,1,15937510,2608,170/332,1 1 1 0 findb 0 0 0 1 movBA findf 0 0 0 1 sub alloc 1 0 1 0 copy dec ifnz jmpb 0 1 0 1 gate divide jmpb 0 0 0 1 1 1 0 0
+A,2,14480013,10193,164/317,1 1 1 0 findb 0 0 0 1 movBA findf findb' 0 1 1 sub alloc 1 0 1 0 copy dec ifnz jmpb 0 1 0 1 gate divide jmpb 0 0 0 1 1 1 0 0
+A,3,14728305,68166,158/308,1 1 1 0 findb 0 0 0 1 movBA findb 0 0 1 1 sub alloc 1 0 1 0 copy dec ifnz jmpb 0 1 0 1 gate divide jmpb 0 0 0 1 1 1 0 0
+A,4,17467131,5368,164/317,1 1 1 0 findb 0 0 0 1 movBA findf 0 0 ifnz' 1 sub alloc 1 0 1 0 copy dec ifnz jmpb 0 1 0 1 gate divide jmpb 0 0 0 1 1 1 0 0
+A,5,16140389,40458,73/136,1 1 1 0 findb 0 0 0 1 movBA findf 0 dec 1 1 sub alloc 1 0 1 0 copy dec ifnz jmpb 0 1 0 1 gate divide jmpb 0 0 0 1 1 1 0 0
+A,6,17731070,11085,169/328,1 1 1 0 findb 0 gate 0 1 movBA findf 0 0 1 1 sub alloc 1 0 1 0 copy dec ifnz jmpb 0 1 0 1 gate divide jmpb 0 0 0 1 1 1 0 0
+A,7,16726932,5513,172/333,1 1 1 0 findb 0 0 0 1 movBA findf 0 0 1 divide' sub alloc 1 0 1 0 copy dec ifnz jmpb 0 1 0 1 gate divide jmpb 0 0 0 1 1 1 0 0
+A,8,10482191,22630,163/318,1 1 1 0 findb 0 0 0 1 movBA findf findb 0 1 1 sub alloc 1 0 1 0 copy dec ifnz jmpb 0 1 0 1 gate divide jmpb 0 0 0 1 1 1 0 0
+A,9,17145294,39230,168/327,1 1 1 0 findb 0 ifnz 0 1 movBA findf 0 0 1 1 sub alloc 1 0 1 0 copy dec ifnz jmpb 0 1 0 1 gate divide jmpb 0 0 0 1 1 1 0 0

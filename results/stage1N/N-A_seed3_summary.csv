@@ -1,0 +1,2 @@
+arm,seed,mu,clock,rounds,births,N,extinct,switches,gate_tests,gate_rejects,deaths_exhaust,deaths_errors,deaths_reaper,ledger_max_abs,min_store,tau_persist,tau_relax,M,cohort,cohort_left,relax_bound_violations,fingerprint,seconds
+N-A,3,0.002,888890498,1505300,6367090,995,0,154,0,0,6267772,97752,1567,0,0,209.938,0.262,6.6850,995,0,0,99169E872954DF8B,565.8

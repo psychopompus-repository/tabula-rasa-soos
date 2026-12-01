@@ -1,0 +1,33 @@
+Design calculations for stage 2a v0.7 (known mathematics, no world). beta = 2, eta = 0.05, 1/r0^2 - 1/sigma^2 = 7.1111
+
+sigma = 0.50, r0 = 0.3000
+  d*(t):  t 0.98 -> 0.4479  t 0.94 -> 0.4608  t 0.80 -> 0.5076  t 0.50 -> 0.6244  t 0.10 -> 0.9179
+  at birth distance d: kernel k(d), net coefficient f(d) for t = 0.98, f(d) * d (the pull per unit eta), and the push f * d from one object at that distance (t = -0.98)
+    d 0.95: k 0.1645, f 0.1479, pull 0.1405, push -0.1658
+    d 1.20: k 0.0561, f 0.0543, pull 0.0652, push -0.0668
+    d 1.41: k 0.0188, f 0.0183, pull 0.0259, push -0.0260
+    d 1.50: k 0.0111, f 0.0109, pull 0.0163, push -0.0163
+    d 1.60: k 0.0060, f 0.0059, pull 0.0094, push -0.0094
+    d 1.84: k 0.0011, f 0.0011, pull 0.0021, push -0.0021
+    d 2.00: k 0.0003, f 0.0003, pull 0.0007, push -0.0007
+  isolated pair, t = 0.98, from 1.8: within 1 % of d* = 0.4479 after 682 co-active steps
+  isolated square ring (neighbours t 0.94, opposites t -0.46): neighbours 0.5782, opposites 0.8177
+  regular tetrahedron (domain C, every pair t 0.80): side d*(0.80) = 0.5076
+  read-out of the square, W = softmax(4<x,x>), equal norms: neighbour 0.3980, opposite 0.2039; d against a uniform domain, mean (W_A - U)+ = 0.0323
+
+sigma = 1.00, r0 = 0.3511
+  d*(t):  t 0.98 -> 0.4479  t 0.94 -> 0.4608  t 0.80 -> 0.5076  t 0.50 -> 0.6244  t 0.10 -> 0.9179
+  at birth distance d: kernel k(d), net coefficient f(d) for t = 0.98, f(d) * d (the pull per unit eta), and the push f * d from one object at that distance (t = -0.98)
+    d 0.95: k 0.6368, f 0.5726, pull 0.5440, push -0.6418
+    d 1.20: k 0.4868, f 0.4712, pull 0.5654, push -0.5794
+    d 1.41: k 0.3701, f 0.3620, pull 0.5105, push -0.5123
+    d 1.50: k 0.3247, f 0.3179, pull 0.4769, push -0.4776
+    d 1.60: k 0.2780, f 0.2724, pull 0.4359, push -0.4361
+    d 1.84: k 0.1840, f 0.1803, pull 0.3318, push -0.3318
+    d 2.00: k 0.1353, f 0.1326, pull 0.2653, push -0.2653
+  isolated pair, t = 0.98, from 1.8: within 1 % of d* = 0.4479 after 52 co-active steps
+  isolated square ring (neighbours t 0.94, opposites t -0.46): neighbours 0.6368, opposites 0.9005
+  regular tetrahedron (domain C, every pair t 0.80): side d*(0.80) = 0.5076
+  read-out of the square, W = softmax(4<x,x>), equal norms: neighbour 0.4091, opposite 0.1818; d against a uniform domain, mean (W_A - U)+ = 0.0379
+
+Run at 2026-11-27 00:03 UTC

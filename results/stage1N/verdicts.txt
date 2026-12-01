@@ -1,0 +1,91 @@
+Stage 1N verdicts (design v0.2 section 8), scored 2026-11-28 06:15 UTC 
+  H1 N-A seed 0: extinct 0, max late occupancy 0.452, exhaustion share 0.985
+  H1 N-A seed 1: extinct 0, max late occupancy 0.455, exhaustion share 0.981
+  H1 N-A seed 2: extinct 0, max late occupancy 0.451, exhaustion share 0.982
+  H1 N-A seed 3: extinct 0, max late occupancy 0.447, exhaustion share 0.984
+  H1 N-A seed 4: extinct 0, max late occupancy 0.460, exhaustion share 0.978
+  H1 N-A seed 5: extinct 0, max late occupancy 0.444, exhaustion share 0.981
+  H1 N-A seed 6: extinct 0, max late occupancy 0.452, exhaustion share 0.982
+  H1 N-A seed 7: extinct 0, max late occupancy 0.455, exhaustion share 0.990
+  H1 N-A seed 8: extinct 0, max late occupancy 0.455, exhaustion share 0.985
+  H1 N-A seed 9: extinct 0, max late occupancy 0.456, exhaustion share 0.977
+  H1 N-A: not extinct 10/10, occupancy < 0.80 10/10, exhaustion >= 90 % 10/10 -> holds
+  H1 N-B seed 0: extinct 0, max late occupancy 0.412, exhaustion share 0.992
+  H1 N-B seed 1: extinct 0, max late occupancy 0.417, exhaustion share 0.994
+  H1 N-B seed 2: extinct 0, max late occupancy 0.407, exhaustion share 0.991
+  H1 N-B seed 3: extinct 0, max late occupancy 0.420, exhaustion share 0.983
+  H1 N-B seed 4: extinct 0, max late occupancy 0.413, exhaustion share 0.993
+  H1 N-B seed 5: extinct 0, max late occupancy 0.353, exhaustion share 0.991
+  H1 N-B seed 6: extinct 0, max late occupancy 0.414, exhaustion share 0.994
+  H1 N-B seed 7: extinct 0, max late occupancy 0.413, exhaustion share 0.992
+  H1 N-B seed 8: extinct 0, max late occupancy 0.369, exhaustion share 0.989
+  H1 N-B seed 9: extinct 0, max late occupancy 0.417, exhaustion share 0.993
+  H1 N-B: not extinct 10/10, occupancy < 0.80 10/10, exhaustion >= 90 % 10/10 -> holds
+  H1 N-C seed 0: extinct 0, max late occupancy 0.456, exhaustion share 0.987
+  H1 N-C seed 1: extinct 0, max late occupancy 0.455, exhaustion share 0.984
+  H1 N-C seed 2: extinct 0, max late occupancy 0.455, exhaustion share 0.985
+  H1 N-C seed 3: extinct 0, max late occupancy 0.459, exhaustion share 0.979
+  H1 N-C seed 4: extinct 0, max late occupancy 0.462, exhaustion share 0.977
+  H1 N-C seed 5: extinct 0, max late occupancy 0.454, exhaustion share 0.985
+  H1 N-C seed 6: extinct 0, max late occupancy 0.449, exhaustion share 0.982
+  H1 N-C seed 7: extinct 0, max late occupancy 0.455, exhaustion share 0.984
+  H1 N-C seed 8: extinct 0, max late occupancy 0.448, exhaustion share 0.980
+  H1 N-C seed 9: extinct 0, max late occupancy 0.458, exhaustion share 0.980
+  H1 N-C: not extinct 10/10, occupancy < 0.80 10/10, exhaustion >= 90 % 10/10 -> holds
+H1 flux steady state: PASS
+
+  H2 seed 0: N-A 27.92, stage 1 A 23.92, N-A3 20.98
+  H2 seed 1: N-A 31.78, stage 1 A 19.99, N-A3 22.94
+  H2 seed 2: N-A 27.99, stage 1 A 23.88, N-A3 22.97
+  H2 seed 3: N-A 27.9, stage 1 A 25, N-A3 23.99
+  H2 seed 4: N-A 29.94, stage 1 A 19.98, N-A3 22.99
+  H2 seed 5: N-A 26.94, stage 1 A 20.98, N-A3 20.96
+  H2 seed 6: N-A 31.78, stage 1 A 23, N-A3 20
+  H2 seed 7: N-A 23.98, stage 1 A 22.99, N-A3 22.98
+  H2 seed 8: N-A 23.96, stage 1 A 23.99, N-A3 19.99
+  H2 seed 9: N-A 28.99, stage 1 A 23.98, N-A3 21
+H2 length: N-A longer than stage 1 A 9/10 (>= 8), N-A3 shorter than N-A 10/10 (>= 8): PASS
+
+H3 M > 0: 40/40, M range 6.206 to 11.285: PASS
+
+  H4 seed 0: pairs 86, higher in H 84 (0.98)
+  H4 seed 1: pairs 79, higher in H 78 (0.99)
+  H4 seed 2: pairs 86, higher in H 85 (0.99)
+  H4 seed 3: pairs 77, higher in H 77 (1.00)
+  H4 seed 4: pairs 82, higher in H 80 (0.98)
+  H4 seed 5: pairs 77, higher in H 75 (0.97)
+  H4 seed 6: pairs 77, higher in H 76 (0.99)
+  H4 seed 7: pairs 73, higher in H 72 (0.99)
+  H4 seed 8: pairs 68, higher in H 66 (0.97)
+  H4 seed 9: pairs 88, higher in H 86 (0.98)
+H4 tracking: 10/10 seeds with >= 70 % (>= 8): PASS
+
+  H5 seed 0: gate_exec_share 0.03
+  H5 seed 1: gate_exec_share 0
+  H5 seed 2: gate_exec_share 0
+  H5 seed 3: gate_exec_share 0.04
+  H5 seed 4: gate_exec_share 0.02
+  H5 seed 5: gate_exec_share 0.03
+  H5 seed 6: gate_exec_share 0
+  H5 seed 7: gate_exec_share 0.01
+  H5 seed 8: gate_exec_share 0.03
+  H5 seed 9: gate_exec_share 0
+H5 gate erodes: 10/10 below 0.5 (>= 7): PASS
+
+  H6/H7 seed 0: late occupancy N-A 0.4083, N-B 0.3642; N-A occupancy in H 0.4043, in L 0.4087
+  H6/H7 seed 1: late occupancy N-A 0.4090, N-B 0.3711; N-A occupancy in H 0.4044, in L 0.4108
+  H6/H7 seed 2: late occupancy N-A 0.4063, N-B 0.3534; N-A occupancy in H 0.4100, in L 0.4049
+  H6/H7 seed 3: late occupancy N-A 0.4085, N-B 0.3619; N-A occupancy in H 0.4133, in L 0.4083
+  H6/H7 seed 4: late occupancy N-A 0.4164, N-B 0.3542; N-A occupancy in H 0.4169, in L 0.4121
+  H6/H7 seed 5: late occupancy N-A 0.4063, N-B 0.3043; N-A occupancy in H 0.4003, in L 0.4125
+  H6/H7 seed 6: late occupancy N-A 0.4073, N-B 0.3619; N-A occupancy in H 0.4076, in L 0.4112
+  H6/H7 seed 7: late occupancy N-A 0.4101, N-B 0.3592; N-A occupancy in H 0.4105, in L 0.4119
+  H6/H7 seed 8: late occupancy N-A 0.4004, N-B 0.3108; N-A occupancy in H 0.4064, in L 0.3927
+  H6/H7 seed 9: late occupancy N-A 0.4119, N-B 0.3676; N-A occupancy in H 0.3934, in L 0.4032
+H6 the gate costs population: 10/10 (>= 9): PASS
+H7 the context moves the population: 6/10 (>= 8): FAIL
+
+Drive-only null (N-A, seed 0, mu 0; not scored): final mean length 40.00 (N-A seed 0: 27.92), b_frac 0.00000 (0.04838), N 560, M Infinity, extinct 0
+
+Ledger: max |residual| over all runs = 0
+Min store over all runs = 0

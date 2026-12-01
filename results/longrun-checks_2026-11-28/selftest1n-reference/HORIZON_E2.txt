@@ -1,0 +1,1 @@
+Horizon E2 reached 2026-11-28 07:03 UTC; checkpoint archived as archive\checkpoint_E2.bin. The run goes on.

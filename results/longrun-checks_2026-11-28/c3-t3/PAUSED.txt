@@ -1,0 +1,8 @@
+PAUSED by the run itself at the end of epoch 2, 2026-11-28 07:04 UTC (welfare protocol v0.1, section 4.2).
+  T3 unexpected maintenance: L-NA-s0 for 2 epochs in a row (this epoch: tau_relax 0.00 rounds, mean lifespan 273.5 rounds; thresholds 0 and 600)
+  T3 unexpected maintenance: L-NA-s1 for 2 epochs in a row (this epoch: tau_relax 0.01 rounds, mean lifespan 341.4 rounds; thresholds 0 and 600)
+  T3 unexpected maintenance: L-NA-s2 for 2 epochs in a row (this epoch: tau_relax 0.00 rounds, mean lifespan 288.4 rounds; thresholds 0 and 600)
+  T3 unexpected maintenance: L-NA3-s0 for 2 epochs in a row (this epoch: tau_relax 0.15 rounds, mean lifespan 279.5 rounds; thresholds 0 and 600)
+  T3 unexpected maintenance: L-NA3-s1 for 2 epochs in a row (this epoch: tau_relax 0.03 rounds, mean lifespan 286.3 rounds; thresholds 0 and 600)
+Readouts: the last rows of epochs.csv; the state is in checkpoint.bin. Nothing was deleted.
+To go on: review, then write REVIEWED.txt here with the decision (resume, resume with a change, or end), and queue the job again.
