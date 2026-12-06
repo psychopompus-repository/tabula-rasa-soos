@@ -84,3 +84,7 @@ Level 0, unchanged.
 - **Self-model:** not applicable.
 - **Containment:** no breach; the confinement rule makes one impossible.
 - **Records:** all state, results and records are kept.
+
+---
+
+**Correction (2026-12-06, found while drafting the article):** §2 says the dominant genomes replicate "about 1.4–2×" more slowly in one context. Across the ten N-A seeds the ratio is **1.17 to 1.97** (seed 8: 83 against 71; seed 3: 72 against 99). Read "1.2–2×". Nothing else changes.

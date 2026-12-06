@@ -278,3 +278,5 @@ Stage 1's measures 1–10 (its design §7), plus:
 - **Stop conditions:** a containment breach (the world's code reaching outside its memory array). This is impossible by the confinement rule, and the host checks it anyway.
 - **End of run:** state, results and records are kept.
 - **On the dedicated machine** (decision (f)): only after N-S1 to N-S5 pass, and with the automatic pause in the job queue.
+
+**Correction, appended 2026-12-06** (found while drafting an article): the 06:15 UTC entry above says the dominant genomes replicate "1.4–2×" more slowly in one context. Across the ten N-A seeds the ratio is **1.17 to 1.97** (see the correction at the end of `results\stage1N\RESULTS_stage1N_2026-11-28.md`). Nothing else changes.
