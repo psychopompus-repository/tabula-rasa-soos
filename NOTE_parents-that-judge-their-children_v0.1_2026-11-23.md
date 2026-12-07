@@ -95,3 +95,19 @@ These predictions were registered on 2026-11-22, before any code (design §8):
 - The Gödel machine: https://arxiv.org/pdf/cs/0309048 ; the Darwin Gödel Machine: https://arxiv.org/abs/2505.22954
 - Developmental selection: https://en.wikipedia.org/wiki/Developmental_selection ; selective embryo abortion: https://en.wikipedia.org/wiki/Selective_embryo_abortion
 - Mutation rates and proofreading: https://www.biorxiv.org/content/10.1101/2024.10.14.618309.full.pdf ; Kondrashov 1995: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8442F4E291A8087612FD65D8CCCC4853/S001667230003439Xa.pdf/modifiers_of_mutationselection_balance_general_approach_and_the_evolution_of_mutation_rates.pdf
+
+## Correction (2026-12-07; appended, nothing above was changed)
+
+**What was wrong.** The prior-work table (the row on the Gödel machine and the Darwin Gödel Machine) says that the Darwin Gödel Machine accepts a self-modification "if it scores well on benchmarks", and that "the acceptance rule is a score". That is not what the paper does.
+
+**What the paper does** (Zhang et al., arXiv 2505.22954, v3, Algorithm 1 and Appendix C.2):
+- A child agent enters the archive if it is **valid**: it still compiles and keeps its basic code-editing ability (`if c.is_valid()` in Algorithm 1). Its score does not decide admission.
+- The benchmark score is used to **weight which parents are chosen** to produce the next children: a sigmoid of the score (λ = 10, α₀ = 0.5), combined with a term that favours parents with fewer children.
+- So admission is a minimal criterion, and selection pressure comes from score-weighted parent choice.
+
+**What changes in this note.**
+- The Darwin Gödel Machine is closer to **minimal-criterion novelty search** (the row above it) than to a score gate: a fixed validity check for entry, plus one scalar score that steers reproduction.
+- The differences from the parent's gate still hold, in a corrected form: the check is imposed by the algorithm, not inherited by the organisms; it does not compare a child with its own parent; and the pressure that remains is one benchmark score, not dominance across contexts.
+- The four elements listed under "What appears new" are unchanged by this correction.
+
+**My decision (2026-12-07).** I keep the line and correct it here, rather than withdrawing it. The text above the correction is unchanged, so the error stays visible with its date.

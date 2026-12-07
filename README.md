@@ -38,7 +38,7 @@ This repository holds the code, the designs and the results of the first stages,
 
 - `STAGE-0-1_design_v0.1_2026-11-22.md`: the stage 1 design, with its dated predictions and run log.
 - `STAGE-2_design_v0.*.md`: the stage 2 design; v0.3 and its amendments are current.
-- `NOTE_parents-that-judge-their-children_v0.1_2026-11-23.md`: the idea of the stage 1 gate, with a literature check.
+- `NOTE_parents-that-judge-their-children_v0.1_2026-11-23.md`: the idea of the stage 1 gate, with a literature check. A correction of 2026-12-07 is appended: the Darwin Gödel Machine admits a child on validity, not on its score.
 - `NESS-*.md`, `DANGER-TOY_design_*.md`, `STAGE-2_families-loop_design_*.md`, `WELFARE-PROTOCOL_*.md`: the later designs and the welfare protocol.
 - `src/WorldOS.cs` (stage 1), `src/WorldOS2a*.cs` (stage 2a, one file per design version), `src/WorldOS1N.cs` and `src/WorldOS1NLong.cs` (stage 1N and its long run), `src/NessToy.cs`, `src/DangerToy.cs`, `src/WorldMain.cs` (a command line for .NET).
 - `run/`: the PowerShell scripts that reproduce every result.
