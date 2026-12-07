@@ -111,3 +111,5 @@ These predictions were registered on 2026-11-22, before any code (design §8):
 - The four elements listed under "What appears new" are unchanged by this correction.
 
 **My decision (2026-12-07).** I keep the line and correct it here, rather than withdrawing it. The text above the correction is unchanged, so the error stays visible with its date.
+
+**Credit.** Alisha Rigsby found this error and told me on 2026-11-27. The correction above follows her reading, checked against the paper (arXiv 2505.22954, v3).
