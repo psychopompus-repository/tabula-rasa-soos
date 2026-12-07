@@ -1,0 +1,25 @@
+Stage 1N: tracking and H7 (descriptive, not scored), 2026-12-06 18:01 UTC
+run | own-L tL | own-H tH | ratio H/L | mean b-rise per H dwell | occupancy gap H-L
+N-A_seed0 | 80.9 82.4 1.019 | 0.193 | -0.0044
+N-A_seed1 | 83.0 88.3 1.064 | 0.216 | -0.0064
+N-A_seed2 | 85.1 85.4 1.004 | 0.210 | 0.0051
+N-A_seed3 | 79.8 76.1 0.953 | 0.216 | 0.0050
+N-A_seed4 | 84.6 80.7 0.954 | 0.166 | 0.0048
+N-A_seed5 | 84.9 95.4 1.124 | 0.167 | -0.0122
+N-A_seed6 | 82.9 83.8 1.011 | 0.223 | -0.0035
+N-A_seed7 | 66.6 64.7 0.971 | 0.244 | -0.0014
+N-A_seed8 | 87.9 74.3 0.846 | 0.268 | 0.0137
+N-A_seed9 | 92.9 114.6 1.234 | 0.194 | -0.0097
+N-A_null-mu0_seed0 | 174.0 340.0 1.954 | 0.000 | -0.0369
+Spearman rho (own-context cost ratio H/L vs occupancy gap H-L, 10 N-A seeds) = -0.915
+Final snapshot timing (N-A): last sample clock; previous switch; share of a mean dwell (5 555 566 units) since it; context; faster in
+  seed 0: 880000001; 879289712; 13%; ctx H, faster in L
+  seed 1: 880000000; 874133956; 106%; ctx L, faster in L
+  seed 2: 880000000; 879317905; 12%; ctx L, faster in H
+  seed 3: 880000001; 876072511; 71%; ctx L, faster in L
+  seed 4: 880000000; 877532291; 44%; ctx L, faster in L
+  seed 5: 880000001; 876754577; 58%; ctx H, faster in L
+  seed 6: 880000000; 874990120; 90%; ctx L, faster in L
+  seed 7: 880000000; 878526398; 27%; ctx L, faster in H
+  seed 8: 880000000; 876165479; 69%; ctx L, faster in H
+  seed 9: 880000000; 879325469; 12%; ctx L, faster in H

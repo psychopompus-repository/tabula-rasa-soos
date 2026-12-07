@@ -88,3 +88,10 @@ Level 0, unchanged.
 ---
 
 **Correction (2026-12-06, found while drafting the article):** §2 says the dominant genomes replicate "about 1.4–2×" more slowly in one context. Across the ten N-A seeds the ratio is **1.17 to 1.97** (seed 8: 83 against 71; seed 3: 72 against 99). Read "1.2–2×". Nothing else changes.
+
+**Correction 2 (2026-12-06, found while auditing the article): H7's mechanism is tracking, and the "1.2–2×" reading was misleading.** Descriptive, after scoring: `run/analyze-stage1N-tracking.sh` → `tracking.txt`.
+- **Tracking is large, not small.** In N-A, the b-fraction rises by **0.17–0.27 on average per H dwell** (up to 0.96). §3's "a small rise" was wrong: I had looked at a single pair.
+- **The population re-adapts to each context within the dwell.** Averaged over each context's own dwells, the median replication time in the current context is about the same in L and H: own-H / own-L = **0.85 to 1.23** (most near 1), against **1.95** in the no-evolution control.
+- **The end-of-run snapshot misled.** §2's "the dominant genomes still replicate 1.2–2× more slowly in one context" compared tL and tH of the population present at the end. In 6 of 10 seeds that population was faster in the context *other* than the one it was in. In four of those six the last sample came 12–27 % of a mean dwell after a switch, and in the other two at 58 % and 69 %. So the snapshot often caught a population still adapted to the previous context.
+- **The residual gaps follow the residual cost, seed by seed.** Spearman's ρ between the own-context cost ratio and the occupancy gap is **−0.915** (10 seeds). Where living in H stays costlier, H holds fewer cells, and vice versa.
+- **So H7 failed because tracking closes the gap, not because something unknown decoupled population size from cost.** My prediction said tracking "narrows the gap"; it closes it. The verdict (FAIL, 6/10) stands as registered. This reading is post hoc and should be confirmed by a registered test (for example, the same worlds with tracking blocked).
