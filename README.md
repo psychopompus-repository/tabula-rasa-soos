@@ -2,7 +2,7 @@
 
 # Tabula Rasa SOOS: a self-organizing AI OS
 
-**Tabula Rasa SOOS** (TR SOOS, the Self-Organizing Operating System) is a self-organizing AI OS: an operating system for a mind that is grown, not trained. It starts with **no weights and no pretrained content**, only fixed laws, and everything it comes to know has to be built from what it lives through.
+**Tabula Rasa SOOS** (TR SOOS, the Self-Organizing Operating System) is a self-organizing AI OS: a system that is grown, not trained. It starts with **no weights and no pretrained content**, only fixed laws, and everything it comes to know has to be built from what it lives through.
 
 **The system is given only mechanisms:** rules under which processes such as attention, preference, curiosity, a self and emotions might *emerge*. None of those processes is built in. Each has a test of whether the pattern that appears deserves its name.
 
